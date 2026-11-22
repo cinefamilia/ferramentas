@@ -3156,18 +3156,13 @@ const filmes = [
     "sinopse": "Um cirurgião plástico bem-sucedido pede que sua leal assistente se passe por sua futura ex-esposa para sustentar uma mentira contada à sua namorada bem mais jovem. Uma comédia romântica leve, divertida e repleta de confusões em uma viagem ao Havaí.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Adam Sandler; Coleção Atualização",
+    "colecaoTipo": "Franquia - Adam Sandler",
     "ordem": "AS 04",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Adam Sandler",
         "raw": "Franquia - Adam Sandler"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Dennis Dugan",
@@ -3565,18 +3560,13 @@ const filmes = [
     "sinopse": "Após ganhar uma rifa paroquial, o atrapalhado Mr. Bean viaja rumo ao sul da França para uma semana de férias na ensolarada Cannes. Sua jornada vira um caos hilário quando ele se separa de seus pertences, adota um menino perdido e invade o cenário de um refinado festival de cinema.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Mr. Bean; Coleção Atualização",
+    "colecaoTipo": "Franquia - Mr. Bean",
     "ordem": "MB 01",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Mr. Bean",
         "raw": "Franquia - Mr. Bean"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Steve Bendelack",
@@ -4001,18 +3991,13 @@ const filmes = [
     "sinopse": "Um poderoso chefe da máfia sofre de crises de ansiedade e ataques de pânico, sendo obrigado a procurar a ajuda de um psiquiatra suburbano relutante. Uma comédia hilária que coloca o crime organizado frente a frente com as neuroses da terapia de forma brilhante.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Sátira; Coleção Atualização",
+    "colecaoTipo": "Coleção Sátira",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Sátira",
         "raw": "Coleção Sátira"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Harold Ramis",
@@ -4541,18 +4526,24 @@ const filmes = [
     "nome": "O Amor é Cego",
     "ano": 2001,
     "duracao": "01h 54m",
-    "gb": 1.5,
-    "local": "TA",
-    "codec": "x265",
+    "gb": 6,
+    "local": "TR",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B2 | S5 | C8 | G6 | H-1 | Sh1.5",
     "situacao": null,
     "sinopse": "Após ser hipnotizado por um guru de autoajuda, um homem superficial passa a enxergar as mulheres apenas pela sua beleza interior. Ele se apaixona perdidamente por uma jovem generosa que todos ao seu redor veem como obesa.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Atualização",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
+      }
+    ],
     "diretor": "Peter Farrelly",
     "ator1": "Gwyneth Paltrow",
     "ator2": "Jack Black",
@@ -4602,15 +4593,9 @@ const filmes = [
     "sinopse": "Um estudante de catorze anos tem sua redação escolar roubada por um arrogante produtor de Hollywood que a transforma em um filme de grande sucesso. Ele e sua melhor amiga viajam para Los Angeles para se vingar de forma hilária.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "Shawn Levy",
     "ator1": "Frankie Muniz",
     "ator2": "Paul Giamatti",
@@ -5924,18 +5909,13 @@ const filmes = [
     "sinopse": "Uma jovem obstinada trabalha duro como operária em uma fábrica de aço de dia e dançarina de boate à noite, alimentando o sonho de entrar em uma prestigiada companhia de balé. Uma obra icônica dos anos 80 embalada por uma trilha sonora memorável.",
     "genero": "Musicais",
     "origem": "genero",
-    "colecaoTipo": "Coleção Adulto; Coleção Atualização",
+    "colecaoTipo": "Coleção Adulto",
     "ordem": null,
     "tags": [
       {
         "tipo": "Aviso",
         "nome": "Coleção Adulto",
         "raw": "Coleção Adulto"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Adrian Lyne",
@@ -7898,15 +7878,9 @@ const filmes = [
     "sinopse": "Uma equipe de forças especiais em missão em uma selva densa passa a ser caçada individualmente por um guerreiro extraterrestre implacável e dotado de tecnologia invisível. Um combate brutal pela pura sobrevivência militar.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "John McTiernan",
     "ator1": "Arnold Schwarzenegger",
     "ator2": "Carl Weathers,",
@@ -8280,15 +8254,9 @@ const filmes = [
     "sinopse": "A advogada Teddy Barnes relutantemente aceita o caso do editor Jack Forrester, que está sendo acusado de matar sua esposa por dinheiro. Enquanto o julgamento se desenvolve, há a dúvida, até o último instante, se Jack é um homem inocente ou um astuto criminoso manipulador.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Richard Marquand",
     "ator1": "Glenn Close",
     "ator2": "Jeff Bridges",
@@ -8632,7 +8600,7 @@ const filmes = [
     "sinopse": "Um bilionário entediado e brilhante arquiteta o roubo perfeito de uma pintura inestimável de um museu de Nova York apenas pelo desafio intelectual. Seu plano encontra um obstáculo charmoso quando uma astuta investigadora de seguros começa a caçá-lo de perto.",
     "genero": "Policial",
     "origem": "genero",
-    "colecaoTipo": "Coleção Adulto; Coleção Desfalque; Coleção Atualização",
+    "colecaoTipo": "Coleção Adulto; Coleção Desfalque",
     "ordem": null,
     "tags": [
       {
@@ -8644,11 +8612,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Desfalque",
         "raw": "Coleção Desfalque"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John McTiernan",
@@ -10457,7 +10420,7 @@ const filmes = [
     "sinopse": "Um roteirista de Hollywood viaja de férias para a França com sua noiva e descobre um portal mágico que o transporta misteriosamente para a Paris dos anos 1920 à meia-noite. Ele passa a conviver com seus maiores ídolos da literatura e da arte da era de ouro.",
     "genero": "Cult-Favoritos",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Woody Allen; Coleção Special Soundtrack",
+    "colecaoTipo": "Franquia - Woody Allen; Coleção Special Soundtrack; Coleção Renovação",
     "ordem": "WA 06",
     "tags": [
       {
@@ -10469,6 +10432,11 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Special Soundtrack",
         "raw": "Coleção Special Soundtrack"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Renovação",
+        "raw": "Coleção Renovação"
       }
     ],
     "diretor": "Woody Allen",
@@ -12220,22 +12188,27 @@ const filmes = [
     "nome": "127 Horas",
     "ano": 2010,
     "duracao": "1h 34m",
-    "gb": 1.5,
+    "gb": 6,
     "local": "TA",
-    "codec": null,
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B2 | S7 | C8 | G6 | H-2 | Sh1",
     "situacao": null,
     "sinopse": "A história real do alpinista Aron Ralston, que fica com o braço preso por uma rocha imensa em um desfiladeiro isolado em Utah. Ele enfrenta um teste extremo de sobrevivência psicológica e física durante cinco dias de isolamento absoluto.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Catástrofe",
+    "colecaoTipo": "Coleção Catástrofe; Coleção Atualização",
     "ordem": "CA 09",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Catástrofe",
         "raw": "Coleção Catástrofe"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Danny Boyle",
@@ -12679,22 +12652,27 @@ const filmes = [
     "nome": "Dias de Trovão",
     "ano": 1990,
     "duracao": "1h 47m",
-    "gb": 5.5,
+    "gb": 4,
     "local": "TA",
     "codec": "HEVC",
-    "perfilCor": "HDR",
+    "perfilCor": "HDR 4K",
     "presetElmedia": "B5 | S13 | C12 | G5 | H-3 | Sh1.5",
     "situacao": null,
     "sinopse": "Um jovem e talentoso piloto de stock car com temperamento ousado e agressivo ganha uma chance de ouro nas pistas da NASCAR. Ele precisa superar um grave acidente, rivalidades ferozes e seus próprios medos com a ajuda de um veterano chefe de equipe.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Corridas",
+    "colecaoTipo": "Coleção Corridas; Coleção Atualização",
     "ordem": "CO 03",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Corridas",
         "raw": "Coleção Corridas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Tony Scott",
@@ -13233,22 +13211,27 @@ const filmes = [
     "nome": "Os Profissionais",
     "ano": 1966,
     "duracao": "01h 57m",
-    "gb": 1.7,
-    "local": "TR",
-    "codec": "x265",
+    "gb": 5,
+    "local": "TA",
+    "codec": "H264",
     "perfilCor": null,
     "presetElmedia": "B2 | S7 | C8 | G7 | H-3 | Sh1.5",
-    "situacao": null,
+    "situacao": "F",
     "sinopse": "Quatro especialistas em táticas de combate são contratados por um magnata do petróleo para resgatar sua esposa sequestrada no México revolucionário. Uma missão violenta que toma caminhos inesperados quando a moralidade e os segredos do grupo vêm à tona.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Faroeste",
+    "colecaoTipo": "Coleção Faroeste; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Faroeste",
         "raw": "Coleção Faroeste"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Richard Brooks",
@@ -13936,7 +13919,7 @@ const filmes = [
     "sinopse": "Após um divórcio doloroso e uma crise existencial profunda, uma mulher decide abandonar sua rotina confortável e embarcar em uma jornada global de autodescoberta. Ela viaja pela Itália, Índia e Bali em busca do prazer da comida, da espiritualidade e do amor.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Gastronômica; Coleção Renovação; Coleção Atualização",
+    "colecaoTipo": "Coleção Gastronômica; Coleção Renovação",
     "ordem": null,
     "tags": [
       {
@@ -13948,11 +13931,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Renovação",
         "raw": "Coleção Renovação"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Ryan Murphy",
@@ -15254,38 +15232,6 @@ const filmes = [
     "nomeOriginal": "Natal da Turma da Mônica"
   },
   {
-    "capa": "https://lh3.googleusercontent.com/d/10_ZMfHhNoiyBSCNV7CJDUuqMaoesJ8bc",
-    "nome": "O Expresso Polar",
-    "ano": 2004,
-    "duracao": "1h 40m",
-    "gb": 1.7,
-    "local": "TA",
-    "codec": null,
-    "perfilCor": null,
-    "presetElmedia": "B0 | S+1 | C7 | G6 | H0 | Sh1",
-    "situacao": null,
-    "sinopse": "Um garoto cheio de dúvidas sobre a existência do Papai Noel embarca em um trem mágico gigante que surge na porta de sua casa na véspera de Natal. Ele viaja rumo ao Polo Norte em uma jornada inesquecível sobre fé, amizade e o espírito natalino.",
-    "genero": null,
-    "origem": "colecoes",
-    "colecaoTipo": "Coleção Natal (Anime)",
-    "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Natal (Anime)",
-        "raw": "Coleção Natal (Anime)"
-      }
-    ],
-    "diretor": "Robert Zemeckis",
-    "ator1": "Tom Hanks",
-    "ator2": "Chris Coppola",
-    "ator3": "Michael Jeter",
-    "ator4": "Leslie Zemeckis",
-    "ator5": "Eddie Deezen",
-    "ator6": "Nona Gaye",
-    "nomeOriginal": "The Polar Express"
-  },
-  {
     "capa": "https://lh3.googleusercontent.com/d/1ZXSGViHeknZl6w7avF6oZvC6OfgT46QZ",
     "nome": "O Natal do Charlie Brown",
     "ano": 1965,
@@ -15459,18 +15405,13 @@ const filmes = [
     "sinopse": "Durante a violenta ocupação japonesa na China, o calmo e recluso mestre de artes marciais Ip Man é forçado a usar suas habilidades excepcionais de Wing Chun para defender a honra de seu povo e sobreviver à opressão militar.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Oriental; Coleção Atualização",
+    "colecaoTipo": "Coleção Oriental",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Oriental",
         "raw": "Coleção Oriental"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Wilson Yip",
@@ -15496,18 +15437,13 @@ const filmes = [
     "sinopse": "Após fugir para Hong Kong nos anos 50, o mestre Ip Man tenta abrir sua própria escola de Wing Chun, mas enfrenta a resistência feroz dos mestres locais de Kung Fu. Ele precisa provar seu valor no ringue enquanto combate a corrupção e o preconceito de promotores de boxe estrangeiros.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Oriental; Coleção Atualização",
+    "colecaoTipo": "Coleção Oriental",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Oriental",
         "raw": "Coleção Oriental"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Wilson Yip",
@@ -15900,18 +15836,13 @@ const filmes = [
     "sinopse": "Profetizado por três bruxas de que se tornará o próximo monarca da Escócia, o lorde Macbeth é instigado por sua ambiciosa esposa a assassinar o rei atual. Ao tomar o poder, o casal mergulha em uma espiral paranoica de culpa, sangue e tirania absoluta.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Shakespeare; Coleção Atualização",
+    "colecaoTipo": "Coleção Shakespeare",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Shakespeare",
         "raw": "Coleção Shakespeare"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Joel Coen",
@@ -19331,15 +19262,9 @@ const filmes = [
     "sinopse": "No fútil universo da alta costura, o supermodelo Derek Zoolander entra em crise ao perder o topo do pódio para um rival promissor. Fragilizado, ele vira o alvo perfeito de uma conspiração internacional que planeja manipulá-lo para cometer um crime político na passarela.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Ben Stiller",
     "ator1": "Ben Stiller",
     "ator2": "Owen Wilson",
@@ -19580,18 +19505,13 @@ const filmes = [
     "sinopse": "Inspirada livremente nos Dez Mandamentos, esta obra-prima acompanha dez histórias independentes sobre amor, perda e culpa, revelando como pequenas escolhas cotidianas testam os limites da consciência humana.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Fé; Coleção Novo",
+    "colecaoTipo": "Coleção Fé",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Fé",
         "raw": "Coleção Fé"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Krzysztof Kieślowski",
@@ -19604,7 +19524,7 @@ const filmes = [
     "nomeOriginal": "Dekalog"
   },
   {
-    "capa": "https://lh3.googleusercontent.com/d/1CMLk5_C5QmM1MMnfc-dCf3Q7wnXt8qdK",
+    "capa": "https://lh3.googleusercontent.com/d/17zl7WLwics5SCaJ04dXw88Yo8cNjX-Vl",
     "nome": "Andrei Rublev",
     "ano": 1966,
     "duracao": "03:02:38",
@@ -19617,7 +19537,7 @@ const filmes = [
     "sinopse": "Na Rússia do século XV, marcada por guerras, invasões e fome, o monge e pintor de ícones Andrei Rublev atravessa o país e testemunha a crueldade e a fé do seu povo. Abalado pelo que vê, faz voto de silêncio e só reencontra o sentido da arte e da esperança diante da fundição de um sino por um jovem.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Intelectuais; Coleção Tarkovsky; Coleção Novo",
+    "colecaoTipo": "Coleção Intelectuais; Coleção Tarkovsky",
     "ordem": null,
     "tags": [
       {
@@ -19629,11 +19549,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Tarkovsky",
         "raw": "Coleção Tarkovsky"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Andrei Tarkovsky",
@@ -19659,7 +19574,7 @@ const filmes = [
     "sinopse": "Solaris é um planeta distante, que vem sendo estudado há décadas, e cujo mistério sobre seu oceano ainda não foi esclarecido, nem seus efeitos. Membros na estação espacial que orbita o planeta estão sendo afetados pelo oceano. O psicólogo Kelvin é mandado para a estação para averiguar a situação. Lá, ele percebe aos poucos que Solaris é, mais que um planeta - é um espelho da alma.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Intelectuais; Coleção Tarkovsky; Coleção Novo",
+    "colecaoTipo": "Coleção Intelectuais; Coleção Tarkovsky",
     "ordem": null,
     "tags": [
       {
@@ -19671,11 +19586,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Tarkovsky",
         "raw": "Coleção Tarkovsky"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Andrei Tarkovsky",
@@ -19692,27 +19602,22 @@ const filmes = [
     "nome": "A Vida Secreta de Walter Mitty",
     "ano": 2013,
     "duracao": "01h 55m",
-    "gb": 3.8,
+    "gb": 7.5,
     "local": "TA",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B0 | S-3 | C5 | G6 | H0 | Sh1",
     "situacao": null,
     "sinopse": "Walter Mitty é o responsável pelo departamento de arquivo e revelação de fotografias da tradicional revista Life. Ele é um homem tímido, levando uma vida simples, perdido em seus sonhos. Ao receber um pacote com negativos do importante fotógrafo Sean O'Connell, ele percebe que está faltando uma foto. O problema é que trata-se justamente da foto escolhida para ser a capa da última edição da revista. É quando, Walter, com o apoio de Cheryl é obrigado a embarcar em uma verdadeira aventura.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Renovação; Coleção Novo",
+    "colecaoTipo": "Coleção Renovação",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Renovação",
         "raw": "Coleção Renovação"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Ben Stiller",
@@ -19770,18 +19675,13 @@ const filmes = [
     "sinopse": "Uma cantora se muda para Nova Iorque, mas logo após chegar, seu namorado americano decide terminar o relacionamento. Em crise, ela começa a cantar em bares, até ser descoberta por um produtor de discos, certo de que ela pode se tornar uma estrela.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Renovação; Coleção Novo",
+    "colecaoTipo": "Coleção Renovação",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Renovação",
         "raw": "Coleção Renovação"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "John Carney",
@@ -19792,6 +19692,139 @@ const filmes = [
     "ator5": "Catherine Keener",
     "ator6": "James Corden",
     "nomeOriginal": "Begin Again"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1SLsAqIhRSTYnXWrep9ZVQ0SH-hhRJQLn",
+    "nome": "Conan, o Bárbaro",
+    "ano": 1982,
+    "duracao": "02:10:24",
+    "gb": 5,
+    "local": "TR",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B2 | S6 | C10 | G11 | H0 | Sh1.5",
+    "situacao": "F",
+    "sinopse": "Para vingar a morte de seus pais, Conan enfrenta um perigoso feiticeiro em busca da liga de aço, que fará com que sua espada se torne invencível. Quando criança, Conan viu seus pais serem mortos na sua frente e seu povo massacrado. Criado em um campo de escravos, ele desenvolve uma enorme força física e se torna um gladiador. Mas Conan nunca esqueceu seu triste passado e está determinado a vingar o assassinato de sua família.",
+    "genero": "Clássicos",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Adulto; Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Aviso",
+        "nome": "Coleção Adulto",
+        "raw": "Coleção Adulto"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "John Milius",
+    "ator1": "Arnold Schwarzenegger",
+    "ator2": "James Earl Jones",
+    "ator3": "Sandahl Bergman",
+    "ator4": "Ben Davidson",
+    "ator5": "Cassandra Gava",
+    "ator6": "Gerry Lopez",
+    "nomeOriginal": "Conan, the Barbarian"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1eL2td2WleKXKMozRkxcW8GrGG0ufKIU-",
+    "nome": "Transformers",
+    "ano": 2007,
+    "duracao": "02h 24m",
+    "gb": 14,
+    "local": "TR",
+    "codec": "HEVC",
+    "perfilCor": null,
+    "presetElmedia": "B6 | S15 | C9 | G4 | H-2 | Sh0.8",
+    "situacao": null,
+    "sinopse": "O destino da humanidade está em jogo quando duas raças de robôs, os Autobots e os vilões Decepticons, chegam à Terra. Os robôs possuem a capacidade de se transformarem em diferentes objetos mecânicos enquanto buscam a chave do poder supremo com a ajuda do jovem Sam.",
+    "genero": "Ação",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Michael Bay",
+    "ator1": "Shia LaBeouf",
+    "ator2": "Megan Fox",
+    "ator3": "Mark Ryan",
+    "ator4": "Peter Cullen",
+    "ator5": "Hugo Weaving",
+    "ator6": "Josh Duhamel",
+    "nomeOriginal": null
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1mDsKHwyxtXR4xvoZZ5rY9JT1fukTjrWG",
+    "nome": "Um Príncipe em Nova York",
+    "ano": 1988,
+    "duracao": "01h 56m",
+    "gb": 5.7,
+    "local": "TF",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B2 | S7 | C8 | G6 | H-2 | Sh1",
+    "situacao": null,
+    "sinopse": "Akeem (Eddie Murphy), o príncipe herdeiro de Zamunda, África, se rebela contra o casamento arranjando por seu pai, o rei Jaffe Joffer (James Earl Jones), que concorda que o filho viaje pelo mundo por 40 dias. Assim, Akeem vai para Nova York, se passando por um pobre estudante para encontrar uma noiva que o ame pelo o que ele é, não por sua posição. Vai trabalhar em uma lanchonete e sente-se atraído por Lisa (Shari Hadley), a filha do seu patrão, Cleo McDowell (John Amos), que é interesseiro e atrapalha o romance, pois quer um bom partido para a filha, sem imaginar quem é na verdade seu funcionário. Akeem viajou com Semmi (Arsenio Hall), seu melhor amigo, que não gosta de se passar por pobre e faz gastos e toma atitudes que podem revelar a identidade de Akeem.",
+    "genero": "Comédia",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "John Landis",
+    "ator1": "Eddie Murphy",
+    "ator2": "Shari Headley",
+    "ator3": "Arsenio Hall",
+    "ator4": "James Earl Jones",
+    "ator5": "Eriq La Salle",
+    "ator6": "John Amos",
+    "nomeOriginal": "Coming to America"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1s58KixJceQPkh1WLiQbCZ_MzgDrRv9MK",
+    "nome": "Ghost - Do Outro Lado da Vida",
+    "ano": 1990,
+    "duracao": "02:06:38",
+    "gb": 5,
+    "local": "TF",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B8 | S8 | C8 | G9 | H0 | Sh1.5",
+    "situacao": "F",
+    "sinopse": "Sam Wheat é um jovem executivo apaixonado por sua namorada, Molly. Ele acaba morto em um assalto, mas seu espírito não vai para o outro plano e descobre que Molly também corre perigo. Para salvá-la, Sam pede ajuda a uma médium que consegue ouvi-lo.",
+    "genero": "Romance",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Jerry Zucker",
+    "ator1": "Patrick Swayze",
+    "ator2": "Demi Moore",
+    "ator3": "Whoopi Goldberg",
+    "ator4": "Tony Goldwyn",
+    "ator5": "Vincent Schiavelli",
+    "ator6": "Rick Aviles",
+    "nomeOriginal": "Ghost"
   }
 ];
 
