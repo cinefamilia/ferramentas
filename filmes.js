@@ -4535,15 +4535,9 @@ const filmes = [
     "sinopse": "Após ser hipnotizado por um guru de autoajuda, um homem superficial passa a enxergar as mulheres apenas pela sua beleza interior. Ele se apaixona perdidamente por uma jovem generosa que todos ao seu redor veem como obesa.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "Peter Farrelly",
     "ator1": "Gwyneth Paltrow",
     "ator2": "Jack Black",
@@ -7321,7 +7315,7 @@ const filmes = [
     "ano": 2015,
     "duracao": "02h 03m",
     "gb": 4.4,
-    "local": "TR",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B-1 | S8 | C10 | G6 | H0 | Sh1",
@@ -7509,7 +7503,7 @@ const filmes = [
     "ano": 1997,
     "duracao": "02:29:40",
     "gb": 5.36,
-    "local": "TR",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B5 | S3 | C10 | G11 | H-1 | Sh1.6",
@@ -7708,7 +7702,7 @@ const filmes = [
     "ano": 1990,
     "duracao": "01h 55m",
     "gb": 1.6,
-    "local": "TR",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B0 | S-2 | C6 | G9 | H+2 | Sh1",
@@ -7870,7 +7864,7 @@ const filmes = [
     "ano": 1987,
     "duracao": "01h 47m",
     "gb": 5,
-    "local": "TR",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B2 | S-3 | C8 | G8 | H0 | Sh1.5",
@@ -7883,7 +7877,7 @@ const filmes = [
     "tags": [],
     "diretor": "John McTiernan",
     "ator1": "Arnold Schwarzenegger",
-    "ator2": "Carl Weathers,",
+    "ator2": "Carl Weathers",
     "ator3": "Elpidia Carrillo",
     "ator4": "Bill Duke",
     "ator5": "Jesse Ventura",
@@ -8194,7 +8188,7 @@ const filmes = [
     "ano": 2004,
     "duracao": "02h 09m",
     "gb": 5,
-    "local": "TR",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B6 | S3 | C9 | G10 | H-1 | Sh1.5",
@@ -8265,6 +8259,132 @@ const filmes = [
     "ator5": "Robert Loggia",
     "ator6": "Michael Dorn",
     "nomeOriginal": "Jagged Edge"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1CYVV8_aDRTEaPZq2jjK8d7iGK83b7gLY",
+    "nome": "Louca Obsessão",
+    "ano": 1990,
+    "duracao": "01h 47m",
+    "gb": 4.6,
+    "local": "TA",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B3 | S3 | C8 | G6 | H-1 | Sh1.2",
+    "situacao": null,
+    "sinopse": "Depois de terminar seu mais novo manuscrito, o escritor de sucesso, Paul Sheldon, decide sair para comemorar. O problema é que está nevando demais e Paul acaba sofrendo um terrível acidente. Ele é salvo e abrigado por uma ex-enfermeira chamada Annie Wilkes, que se auto-intitula sua fã número um. Aparentemente uma simpática e doce senhora, Annie, aos poucos, vai se revelando uma sádica psicótica, que começa a torturar Paul quando descobre que ele matou sua personagem favorita em seu último livro publicado. Agora, Paul Sheldon terá de usar suas artimanhas de escritor para ganhar tempo, enganar Annie e, com sorte, escapar deste pesadelo.",
+    "genero": "Suspense",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Rob Reiner",
+    "ator1": "Kathy Bates",
+    "ator2": "James Caan",
+    "ator3": "Richard Farnsworth",
+    "ator4": "Lauren Bacall",
+    "ator5": "Frances Sternhagen",
+    "ator6": "Graham Jarvis",
+    "nomeOriginal": "Misery"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1sLKkpU5yylVc_FczxdyArnOTmsbcOjK_",
+    "nome": "Senhores do Crime",
+    "ano": 2007,
+    "duracao": "01h 41m",
+    "gb": 3.7,
+    "local": "TR",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B1 | S5 | C6 | G7 | H0 | Sh1.25",
+    "situacao": null,
+    "sinopse": "Anna (Naomi Watts) é uma parteira que trabalha em um hospital de Londres. Um dia ela testemunha a morte de uma jovem, durante um parto realizado em pleno Natal. Ela decide dar a notícia de seu falecimento pessoalmente, o que a faz pesquisar sobre sua identidade e família. A busca acaba colocando-a em contato com o lucrativo tráfico do sexo, comandado por uma organização criminosa da Rússia. Logo Anna conhece Nikolai (Viggo Mortensen), um homem violento e misterioso que é mais do que aparenta.",
+    "genero": "Suspense",
+    "origem": "genero",
+    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia; Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção X-Cinema Cult",
+        "raw": "Coleção X-Cinema Cult"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Submundo",
+        "raw": "Coleção Submundo"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Máfia",
+        "raw": "Coleção Máfia"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "David Cronenberg",
+    "ator1": "Viggo Mortensen",
+    "ator2": "Naomi Watts",
+    "ator3": "Vincent Cassel",
+    "ator4": "Armin Mueller-Stahl",
+    "ator5": "Sinéad Cusack",
+    "ator6": "Donald Sumpter",
+    "nomeOriginal": "Eastern Promises"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/11ZDbtvAyiiMHDh_ZGuvqEI7u7A7-v26o",
+    "nome": "Marcas da Violência",
+    "ano": 2005,
+    "duracao": "01h 36m",
+    "gb": 5,
+    "local": "TR",
+    "codec": "HEVC",
+    "perfilCor": "HDR",
+    "presetElmedia": "B1 | S-3 | C6 | G8 | H-1 | Sh1.4",
+    "situacao": null,
+    "sinopse": "Tom Stall leva uma vida tranquila e feliz na pequena cidade de Millbrook, no estado de Indiana, onde mora com sua esposa Edie e seus dois filhos. Um dia esta rotina de calmaria é interrompida quando Tom consegue impedir um assalto em seu restaurante. Percebendo o perigo, Tom se antecipa e consegue salvar seus clientes e amigos e, em legítima defesa, mata dois criminosos. Considerado um herói, Tom tem sua vida inteiramente transformada a partir de então. A mídia passa a segui-lo, o que o obriga a falar com ela regularmente e faz com que ele deseje que sua vida retorne à calmaria anterior. Surge então em sua vida Carl Fogarty, um misterioso homem que acredita que Tom lhe fez mal no passado.",
+    "genero": "Suspense",
+    "origem": "genero",
+    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia; Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção X-Cinema Cult",
+        "raw": "Coleção X-Cinema Cult"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Submundo",
+        "raw": "Coleção Submundo"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Máfia",
+        "raw": "Coleção Máfia"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "David Cronenberg",
+    "ator1": "Viggo Mortensen",
+    "ator2": "Maria Bello",
+    "ator3": "Ed Harris",
+    "ator4": "William Hurt",
+    "ator5": "Ashton Holmes",
+    "ator6": "Peter MacNeill",
+    "nomeOriginal": "A History of Violence"
   },
   {
     "capa": "https://lh3.googleusercontent.com/d/12xbHGY_XOqW0y47A-h82RhmUoVgzn_5g",
@@ -12197,18 +12317,13 @@ const filmes = [
     "sinopse": "A história real do alpinista Aron Ralston, que fica com o braço preso por uma rocha imensa em um desfiladeiro isolado em Utah. Ele enfrenta um teste extremo de sobrevivência psicológica e física durante cinco dias de isolamento absoluto.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Catástrofe; Coleção Atualização",
+    "colecaoTipo": "Coleção Catástrofe",
     "ordem": "CA 09",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Catástrofe",
         "raw": "Coleção Catástrofe"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Danny Boyle",
@@ -12661,18 +12776,13 @@ const filmes = [
     "sinopse": "Um jovem e talentoso piloto de stock car com temperamento ousado e agressivo ganha uma chance de ouro nas pistas da NASCAR. Ele precisa superar um grave acidente, rivalidades ferozes e seus próprios medos com a ajuda de um veterano chefe de equipe.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Corridas; Coleção Atualização",
+    "colecaoTipo": "Coleção Corridas",
     "ordem": "CO 03",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Corridas",
         "raw": "Coleção Corridas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Tony Scott",
@@ -13220,18 +13330,13 @@ const filmes = [
     "sinopse": "Quatro especialistas em táticas de combate são contratados por um magnata do petróleo para resgatar sua esposa sequestrada no México revolucionário. Uma missão violenta que toma caminhos inesperados quando a moralidade e os segredos do grupo vêm à tona.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Faroeste; Coleção Atualização",
+    "colecaoTipo": "Coleção Faroeste",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Faroeste",
         "raw": "Coleção Faroeste"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Richard Brooks",
@@ -16641,6 +16746,38 @@ const filmes = [
     "nomeOriginal": "Le Petit Nicolas"
   },
   {
+    "capa": "https://lh3.googleusercontent.com/d/19WRv1OU7KJsFjDOUNe1lNN_ERQgOFJyD",
+    "nome": "Big - Quero Ser Grande",
+    "ano": 1988,
+    "duracao": "01h 45m",
+    "gb": 3.8,
+    "local": "TA",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B2 | S5 | C8 | G6 | H-1 | Sh1.5",
+    "situacao": null,
+    "sinopse": "Em um passeio num parque de diversões Josh acaba barrado na montanha-russa. Revoltado, ele pede à máquina dos desejos para ser grande. No dia seguinte o pedido foi realizado e a mãe o expulsa de casa, pois não conhece aquele estranho de trinta anos. Josh, porém, continua sendo apenas uma criança e agora precisa aprender a se relacionar no mundo dos adultos.",
+    "genero": "Filmes Família",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Penny Marshall",
+    "ator1": "Tom Hanks",
+    "ator2": "Elizabeth Perkins",
+    "ator3": "Robert Loggia",
+    "ator4": "John Heard",
+    "ator5": "Jared Rushton",
+    "ator6": "Jon Lovitz",
+    "nomeOriginal": "Big"
+  },
+  {
     "capa": "https://lh3.googleusercontent.com/d/1Trr7iGftVCQFeRRXP2qmYurtCJCc0RTn",
     "nome": "Meus Caros Amigos",
     "ano": 1975,
@@ -19694,6 +19831,43 @@ const filmes = [
     "nomeOriginal": "Begin Again"
   },
   {
+    "capa": "https://lh3.googleusercontent.com/d/1Upt1eI7cgcxzEbAFfphgt-3cqRACvQlr",
+    "nome": "Hector e a Procura da Felicidade",
+    "ano": 2014,
+    "duracao": "01:59:40",
+    "gb": 4,
+    "local": "TA",
+    "codec": "HEVC",
+    "perfilCor": null,
+    "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
+    "situacao": null,
+    "sinopse": "O psiquiatra Hector está cansado de sua vida e dos problemas de seus pacientes. Ele, na verdade, se sente frustrado por não conseguir ajudar seus pacientes a encontrarem a felicidade. Com o incentivo da esposa Clara, ele faz uma viagem sozinho ao redor do mundo, em busca de novas experiências. Durante a viagem, ele questiona as pessoas sobre o que as faz feliz e se dá conta que precisa questionar-se a si mesmo.",
+    "genero": null,
+    "origem": "colecoes",
+    "colecaoTipo": "Coleção Renovação; Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Renovação",
+        "raw": "Coleção Renovação"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Peter Chelsom",
+    "ator1": "Simon Pegg",
+    "ator2": "Rosamund Pike",
+    "ator3": "Toni Collette",
+    "ator4": "Stellan Skarsgård",
+    "ator5": "Christopher Plummer",
+    "ator6": "Jean Reno",
+    "nomeOriginal": "Hector and the Search for Happiness"
+  },
+  {
     "capa": "https://lh3.googleusercontent.com/d/1SLsAqIhRSTYnXWrep9ZVQ0SH-hhRJQLn",
     "nome": "Conan, o Bárbaro",
     "ano": 1982,
@@ -19707,18 +19881,13 @@ const filmes = [
     "sinopse": "Para vingar a morte de seus pais, Conan enfrenta um perigoso feiticeiro em busca da liga de aço, que fará com que sua espada se torne invencível. Quando criança, Conan viu seus pais serem mortos na sua frente e seu povo massacrado. Criado em um campo de escravos, ele desenvolve uma enorme força física e se torna um gladiador. Mas Conan nunca esqueceu seu triste passado e está determinado a vingar o assassinato de sua família.",
     "genero": "Clássicos",
     "origem": "genero",
-    "colecaoTipo": "Coleção Adulto; Coleção Novo",
+    "colecaoTipo": "Coleção Adulto",
     "ordem": null,
     "tags": [
       {
         "tipo": "Aviso",
         "nome": "Coleção Adulto",
         "raw": "Coleção Adulto"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "John Milius",
@@ -19744,15 +19913,9 @@ const filmes = [
     "sinopse": "O destino da humanidade está em jogo quando duas raças de robôs, os Autobots e os vilões Decepticons, chegam à Terra. Os robôs possuem a capacidade de se transformarem em diferentes objetos mecânicos enquanto buscam a chave do poder supremo com a ajuda do jovem Sam.",
     "genero": "Ação",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Michael Bay",
     "ator1": "Shia LaBeouf",
     "ator2": "Megan Fox",
@@ -19768,12 +19931,38 @@ const filmes = [
     "ano": 1988,
     "duracao": "01h 56m",
     "gb": 5.7,
-    "local": "TF",
+    "local": "TA",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B2 | S7 | C8 | G6 | H-2 | Sh1",
     "situacao": null,
     "sinopse": "Akeem (Eddie Murphy), o príncipe herdeiro de Zamunda, África, se rebela contra o casamento arranjando por seu pai, o rei Jaffe Joffer (James Earl Jones), que concorda que o filho viaje pelo mundo por 40 dias. Assim, Akeem vai para Nova York, se passando por um pobre estudante para encontrar uma noiva que o ame pelo o que ele é, não por sua posição. Vai trabalhar em uma lanchonete e sente-se atraído por Lisa (Shari Hadley), a filha do seu patrão, Cleo McDowell (John Amos), que é interesseiro e atrapalha o romance, pois quer um bom partido para a filha, sem imaginar quem é na verdade seu funcionário. Akeem viajou com Semmi (Arsenio Hall), seu melhor amigo, que não gosta de se passar por pobre e faz gastos e toma atitudes que podem revelar a identidade de Akeem.",
+    "genero": "Comédia",
+    "origem": "genero",
+    "colecaoTipo": null,
+    "ordem": null,
+    "tags": [],
+    "diretor": "John Landis",
+    "ator1": "Eddie Murphy",
+    "ator2": "Shari Headley",
+    "ator3": "Arsenio Hall",
+    "ator4": "James Earl Jones",
+    "ator5": "Eriq La Salle",
+    "ator6": "John Amos",
+    "nomeOriginal": "Coming to America"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/16DGhAFg7CmeuphGnfEZpvuuaXa6tef0k",
+    "nome": "Cuidado com as Gêmeas",
+    "ano": 1988,
+    "duracao": "01:37:45",
+    "gb": 1.2,
+    "local": "TA",
+    "codec": "x265",
+    "perfilCor": null,
+    "presetElmedia": "B-1 | S8 | C10 | G8 | H0 | Sh1.4",
+    "situacao": "F",
+    "sinopse": "Numa pacata cidade do interior americano, dois pares de gêmeas nascem na mesma hora. Mas a enfermeira se confunde e troca os bebês. Quarenta anos depois seus caminhos se cruzam no luxuoso Plaza Hotel em Nova York. O resultado é uma loucura total que vai fazer você rir como nunca.",
     "genero": "Comédia",
     "origem": "genero",
     "colecaoTipo": "Coleção Novo",
@@ -19785,14 +19974,46 @@ const filmes = [
         "raw": "Coleção Novo"
       }
     ],
-    "diretor": "John Landis",
-    "ator1": "Eddie Murphy",
-    "ator2": "Shari Headley",
-    "ator3": "Arsenio Hall",
-    "ator4": "James Earl Jones",
-    "ator5": "Eriq La Salle",
-    "ator6": "John Amos",
-    "nomeOriginal": "Coming to America"
+    "diretor": "Jim Abrahams",
+    "ator1": "Bette Midler",
+    "ator2": "Lily Tomlin",
+    "ator3": "Fred Ward",
+    "ator4": "Edward Herrmann",
+    "ator5": "Michele Placido",
+    "ator6": "Daniel Gerroll",
+    "nomeOriginal": "Big Business"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1UpbWD3hCfaMU7wQKDvyuUFfCghzaTQQW",
+    "nome": "Irmãos Gêmeos",
+    "ano": 1988,
+    "duracao": "01h 46m",
+    "gb": 6,
+    "local": "TA",
+    "codec": "HEVC",
+    "perfilCor": null,
+    "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
+    "situacao": null,
+    "sinopse": "Por acaso, Julius e Vincent descobrem que são irmãos gêmeos. O primeiro é alto, loiro, calmo, enquanto o segundo é um charlatão baixinho e moreno. Juntos, eles vão ver como a educação em famílias diferentes moldaram suas personalidades opostas.",
+    "genero": "Comédia",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Ivan Reitman",
+    "ator1": "Arnold Schwarzenegger",
+    "ator2": "Danny DeVito",
+    "ator3": "Kelly Preston",
+    "ator4": "Chloe Webb",
+    "ator5": "Bonnie Bartlett",
+    "ator6": "Marshall Bell",
+    "nomeOriginal": "Twins"
   },
   {
     "capa": "https://lh3.googleusercontent.com/d/1s58KixJceQPkh1WLiQbCZ_MzgDrRv9MK",
@@ -19808,6 +20029,106 @@ const filmes = [
     "sinopse": "Sam Wheat é um jovem executivo apaixonado por sua namorada, Molly. Ele acaba morto em um assalto, mas seu espírito não vai para o outro plano e descobre que Molly também corre perigo. Para salvá-la, Sam pede ajuda a uma médium que consegue ouvi-lo.",
     "genero": "Romance",
     "origem": "genero",
+    "colecaoTipo": null,
+    "ordem": null,
+    "tags": [],
+    "diretor": "Jerry Zucker",
+    "ator1": "Patrick Swayze",
+    "ator2": "Demi Moore",
+    "ator3": "Whoopi Goldberg",
+    "ator4": "Tony Goldwyn",
+    "ator5": "Vincent Schiavelli",
+    "ator6": "Rick Aviles",
+    "nomeOriginal": "Ghost"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1q3LnUSDsNtUERhmn8PKdZhDalOPfzeOb",
+    "nome": "Antes do Amanhecer",
+    "ano": 1995,
+    "duracao": "01h 40m",
+    "gb": 4.9,
+    "local": "TA",
+    "codec": "AV1",
+    "perfilCor": null,
+    "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
+    "situacao": null,
+    "sinopse": "Um jovem americano e uma estudante francesa, se conhecem no trem para Viena. Ele a convence a desembarcar em Viena e gradativamente vão se envolvendo em uma paixão crescente. Mas no dia seguinte cada um precisará ir para seus destinos.",
+    "genero": "Romance",
+    "origem": "genero",
+    "colecaoTipo": "Franquia - Before; Coleção Novo",
+    "ordem": "BS 01",
+    "tags": [
+      {
+        "tipo": "Franquia",
+        "nome": "Before",
+        "raw": "Franquia - Before"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Richard Linklater",
+    "ator1": "Ethan Hawke",
+    "ator2": "Julie Delpy",
+    "ator3": "Andrea Eckert",
+    "ator4": "Hanno Pöschl",
+    "ator5": "Karl Bruckschwaiger",
+    "ator6": "Tex Rubinowitz",
+    "nomeOriginal": "Before Sunrise"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/15LUmVo11ZIJWhJAbdlX3G3WwgRmV952B",
+    "nome": "Antes do Pôr do Sol",
+    "ano": 2004,
+    "duracao": "01h 20m",
+    "gb": 4.7,
+    "local": "TA",
+    "codec": "AV1",
+    "perfilCor": null,
+    "presetElmedia": "B2 | S7 | C8 | G7 | H-3 | Sh1.5",
+    "situacao": null,
+    "sinopse": "Após nove anos, ele, agora escritor e ela, ambientalista - reencontram-se em Paris. Apesar de ambos estarem comprometidos com outras pessoas, parece que ainda há um forte sentimento entre eles.",
+    "genero": "Romance",
+    "origem": "genero",
+    "colecaoTipo": "Franquia - Before; Coleção Novo",
+    "ordem": "BS 02",
+    "tags": [
+      {
+        "tipo": "Franquia",
+        "nome": "Before",
+        "raw": "Franquia - Before"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "Richard Linklater",
+    "ator1": "Ethan Hawke",
+    "ator2": "Julie Delpy",
+    "ator3": "Vernon Dobtcheff",
+    "ator4": "Louise Lemoine Torrès",
+    "ator5": "Rodolphe Pauly",
+    "ator6": "Mariane Plasteig",
+    "nomeOriginal": "Before Sunset"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1m14FLgWvhdNGVvWFhsK5V2PKxGaiw4tu",
+    "nome": "O Guarda-Costas",
+    "ano": 1992,
+    "duracao": "02h 09m",
+    "gb": 5.2,
+    "local": "TA",
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
+    "presetElmedia": "B-1 | S8 | C10 | G6 | H0 | Sh1",
+    "situacao": null,
+    "sinopse": "Frank Farmer, um guarda-costas altamente eficiente e caro, é contratado para proteger Rachel Marron, uma grande cantora e atriz que está recebendo cartas anônimas e ameaçadoras. Frank é um ex-agente do Serviço Secreto que ainda não se perdoou do sentimento de culpa em relação à sua inabilidade de proteger o presidente Reagan, que quase foi assassinado por John Hinckley. Frank e Rachel se apaixonam, mas ele não deixa este amor evoluir, pois quando estão juntos Rachel fica vulnerável. Paralelamente, novos atentados acontecem.",
+    "genero": "Romance",
+    "origem": "genero",
     "colecaoTipo": "Coleção Novo",
     "ordem": null,
     "tags": [
@@ -19817,14 +20138,14 @@ const filmes = [
         "raw": "Coleção Novo"
       }
     ],
-    "diretor": "Jerry Zucker",
-    "ator1": "Patrick Swayze",
-    "ator2": "Demi Moore",
-    "ator3": "Whoopi Goldberg",
-    "ator4": "Tony Goldwyn",
-    "ator5": "Vincent Schiavelli",
-    "ator6": "Rick Aviles",
-    "nomeOriginal": "Ghost"
+    "diretor": "Mick Jackson",
+    "ator1": "Kevin Costner",
+    "ator2": "Whitney Houston",
+    "ator3": "Gary Kemp",
+    "ator4": "Bill Cobbs",
+    "ator5": "Ralph Waite",
+    "ator6": "Tomas Arana",
+    "nomeOriginal": "The Bodyguard"
   }
 ];
 
