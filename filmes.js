@@ -577,7 +577,7 @@ const filmes = [
     "ano": 1997,
     "duracao": "01h 48m",
     "gb": 1.5,
-    "local": "TF",
+    "local": "TR",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B4 | S6 | C7 | G5 | H-1 | Sh1.2",
@@ -2158,7 +2158,7 @@ const filmes = [
     "ano": 2005,
     "duracao": "02:15:04",
     "gb": 5.5,
-    "local": "TR",
+    "local": "Plenae",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B5 | S13 | C9 | G4 | H-5 | Sh1.5",
@@ -2508,7 +2508,7 @@ const filmes = [
     "ano": 2009,
     "duracao": "01h 43m",
     "gb": 3.7,
-    "local": "TA",
+    "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B0 | S-5 | C7 | G7 | H-3 | Sh1.2",
@@ -2953,18 +2953,24 @@ const filmes = [
     "nome": "Stallone Cobra",
     "ano": 1986,
     "duracao": "01h 27m",
-    "gb": 1.3,
+    "gb": 3.1,
     "local": "TR",
-    "codec": "x265",
-    "perfilCor": null,
+    "codec": "HEVC",
+    "perfilCor": "HDR 4K",
     "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
     "situacao": null,
     "sinopse": "Um policial durão e de métodos nada convencionais é escalado para proteger a única testemunha sobrevivente de uma seita de assassinos psicopatas. Ele transforma uma pequena cidade em um verdadeiro campo de batalha urbano para deter o avanço dos criminosos.",
     "genero": "Ação",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Atualização",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
+      }
+    ],
     "diretor": "George P. Cosmatos",
     "ator1": "Sylvester Stallone",
     "ator2": "Brigitte Nielsen",
@@ -3084,7 +3090,7 @@ const filmes = [
     "ano": 2006,
     "duracao": "01h 50m",
     "gb": 5.5,
-    "local": "TA",
+    "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B3 | S3 | C8 | G6 | H-1 | Sh1.2",
@@ -4474,8 +4480,8 @@ const filmes = [
     "nome": "Meu Pai Herói",
     "ano": 1994,
     "duracao": "01h 30m",
-    "gb": 0.9,
-    "local": "TR",
+    "gb": 5,
+    "local": "TF",
     "codec": null,
     "perfilCor": null,
     "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
@@ -4483,9 +4489,15 @@ const filmes = [
     "sinopse": "Um pai divorciado leva sua filha adolescente para passar as férias em um resort tropical nas Bahamas para tentar se reaproximar dela. Tudo foge do controle quando a jovem inventa uma mentira absurda para impressionar um rapaz, gerando mal-entendidos hilários.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Atualização",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
+      }
+    ],
     "diretor": "Steve Miner",
     "ator1": "Gérard Depardieu",
     "ator2": "Katherine Heigl",
@@ -5227,7 +5239,7 @@ const filmes = [
     "ano": 1980,
     "duracao": "02h 14m",
     "gb": 2,
-    "local": "TF",
+    "local": "TR",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B5 | S17 | C8 | G6 | H-2 | Sh1",
@@ -5524,18 +5536,24 @@ const filmes = [
     "nome": "Amores Eletrônicos",
     "ano": 1984,
     "duracao": "01h 35m",
-    "gb": 1.5,
+    "gb": 5,
     "local": "TF",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B5 | S17 | C8 | G6 | H-2 | Sh1",
     "situacao": null,
     "sinopse": "Um arquiteto tímido compra um computador moderno para organizar sua vida, mas a máquina ganha consciência própria e se apaixona pela vizinha dele. Começa então um triângulo amoroso bizarro e tecnológico em plena era do sintetizador e do pop dos anos 80.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Atualização",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
+      }
+    ],
     "diretor": "Steve Barron",
     "ator1": "Lenny Von Dohlen",
     "ator2": "Virginia Madsen",
@@ -5550,18 +5568,24 @@ const filmes = [
     "nome": "Don Juan DeMarco",
     "ano": 1994,
     "duracao": "01h 37m",
-    "gb": 1.5,
-    "local": "TA",
-    "codec": "x265",
+    "gb": 4.8,
+    "local": "TF",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B-1 | S8 | C10 | G6 | H0 | Sh1",
     "situacao": null,
     "sinopse": "Um jovem psiquiatra prestes a se aposentar assume o caso de um homem que afirma ser o lendário amante Don Juan. Durante o tratamento, as histórias românticas do paciente acabam reacendendo a paixão no casamento do próprio médico.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Atualização",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
+      }
+    ],
     "diretor": "Jeremy Leven",
     "ator1": "Johnny Depp",
     "ator2": "Marlon Brando",
@@ -5637,9 +5661,15 @@ const filmes = [
     "sinopse": "Um homem determinado a reconstruir sua vida após sair de uma instituição psiquiátrica tenta reconquistar sua ex-esposa. Seus planos mudam quando ele conhece uma jovem misteriosa e excêntrica que possui seus próprios traumas, criando uma conexão intensa e imprevisível.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Renovação",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Renovação",
+        "raw": "Coleção Renovação"
+      }
+    ],
     "diretor": "David O. Russell",
     "ator1": "Bradley Cooper",
     "ator2": "Jennifer Lawrence",
@@ -8162,7 +8192,7 @@ const filmes = [
     "ano": 2007,
     "duracao": "01h 28m",
     "gb": 3,
-    "local": "TF",
+    "local": "TR",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B0 | S-2 | C6 | G9 | H+2 | Sh1",
@@ -8274,15 +8304,9 @@ const filmes = [
     "sinopse": "Depois de terminar seu mais novo manuscrito, o escritor de sucesso, Paul Sheldon, decide sair para comemorar. O problema é que está nevando demais e Paul acaba sofrendo um terrível acidente. Ele é salvo e abrigado por uma ex-enfermeira chamada Annie Wilkes, que se auto-intitula sua fã número um. Aparentemente uma simpática e doce senhora, Annie, aos poucos, vai se revelando uma sádica psicótica, que começa a torturar Paul quando descobre que ele matou sua personagem favorita em seu último livro publicado. Agora, Paul Sheldon terá de usar suas artimanhas de escritor para ganhar tempo, enganar Annie e, com sorte, escapar deste pesadelo.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Rob Reiner",
     "ator1": "Kathy Bates",
     "ator2": "James Caan",
@@ -8306,7 +8330,7 @@ const filmes = [
     "sinopse": "Anna (Naomi Watts) é uma parteira que trabalha em um hospital de Londres. Um dia ela testemunha a morte de uma jovem, durante um parto realizado em pleno Natal. Ela decide dar a notícia de seu falecimento pessoalmente, o que a faz pesquisar sobre sua identidade e família. A busca acaba colocando-a em contato com o lucrativo tráfico do sexo, comandado por uma organização criminosa da Rússia. Logo Anna conhece Nikolai (Viggo Mortensen), um homem violento e misterioso que é mais do que aparenta.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia; Coleção Novo",
+    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia",
     "ordem": null,
     "tags": [
       {
@@ -8323,11 +8347,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Máfia",
         "raw": "Coleção Máfia"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "David Cronenberg",
@@ -8353,7 +8372,7 @@ const filmes = [
     "sinopse": "Tom Stall leva uma vida tranquila e feliz na pequena cidade de Millbrook, no estado de Indiana, onde mora com sua esposa Edie e seus dois filhos. Um dia esta rotina de calmaria é interrompida quando Tom consegue impedir um assalto em seu restaurante. Percebendo o perigo, Tom se antecipa e consegue salvar seus clientes e amigos e, em legítima defesa, mata dois criminosos. Considerado um herói, Tom tem sua vida inteiramente transformada a partir de então. A mídia passa a segui-lo, o que o obriga a falar com ela regularmente e faz com que ele deseje que sua vida retorne à calmaria anterior. Surge então em sua vida Carl Fogarty, um misterioso homem que acredita que Tom lhe fez mal no passado.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia; Coleção Novo",
+    "colecaoTipo": "Coleção X-Cinema Cult; Coleção Submundo; Coleção Máfia",
     "ordem": null,
     "tags": [
       {
@@ -8370,11 +8389,6 @@ const filmes = [
         "tipo": "Coleção",
         "nome": "Coleção Máfia",
         "raw": "Coleção Máfia"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "David Cronenberg",
@@ -9431,7 +9445,7 @@ const filmes = [
     "ano": 1988,
     "duracao": "02:12:10",
     "gb": 8.47,
-    "local": "HD - TR",
+    "local": "HD - King",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B8 | S9 | C7 | G10 | H-2 | Sh1.5",
@@ -9462,11 +9476,11 @@ const filmes = [
     "nome": "Duro de Matar 2",
     "ano": 1990,
     "duracao": "02:03:22",
-    "gb": 13.32,
-    "local": "HD - TR",
+    "gb": 7.7,
+    "local": "HD - King",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
-    "presetElmedia": "B9 | S7 | C7 | G9 | H-1 | Sh1",
+    "presetElmedia": "B9 | S7 | C7 | G9 | H-1 | Sh1.5",
     "situacao": "F",
     "sinopse": "Em plena véspera de Natal, o incansável policial John McClane aguarda o pouso do avião de sua esposa em um movimentado aeroporto internacional de Washington. Seus planos mudam quando uma unidade militar dissidente assume o controle dos sistemas de tráfego aéreo.",
     "genero": "Cult-Favoritos",
@@ -12575,27 +12589,32 @@ const filmes = [
     "nome": "10 Coisas que Eu Odeio em Você",
     "ano": 1999,
     "duracao": "1h 37m",
-    "gb": 1.9,
+    "gb": 6.2,
     "local": "TA",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B0 | S-2 | C7 | G6 | H0 | Sh1",
     "situacao": null,
     "sinopse": "Um jovem apaixonado suborna um rebelde misterioso da escola para que ele seduza uma garota ranzinza e antissocial. O plano visa permitir que a irmã mais nova dela receba autorização do pai rígido para namorar em uma charmosa releitura adolescente.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas",
+    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Gil Junger",
     "ator1": "Heath Ledger",
-    "ator2": "Julia Roberts",
+    "ator2": "Julia Stiles",
     "ator3": "Joseph Gordon-Levitt",
     "ator4": "Larisa Oleynik",
     "ator5": "David Krumholtz",
@@ -12607,22 +12626,27 @@ const filmes = [
     "nome": "As Patricinhas de Beverly Hills",
     "ano": 1995,
     "duracao": "1h 37m",
-    "gb": 1.8,
+    "gb": 5.4,
     "local": "TA",
-    "codec": "x265",
-    "perfilCor": null,
+    "codec": "HEVC",
+    "perfilCor": "HDR",
     "presetElmedia": "B6 | S15 | C9 | G4 | H-2 | Sh0.8",
     "situacao": null,
     "sinopse": "Uma jovem rica, popular e estilosa de Beverly Hills decide usar sua influência social para transformar uma aluna nova e desajeitada em um sucesso na escola. No processo, ela acaba descobrindo seus próprios sentimentos e a importância de olhar além das aparências.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas",
+    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Amy Heckerling",
@@ -12639,22 +12663,27 @@ const filmes = [
     "nome": "Como Perder um Homem em 10 Dias",
     "ano": 2003,
     "duracao": "1h 56m",
-    "gb": 1.7,
+    "gb": 4.6,
     "local": "TA",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B-1 | S8 | C10 | G6 | H0 | Sh1",
     "situacao": null,
     "sinopse": "Uma jornalista decide escrever uma matéria prática sobre como afastar um homem em pouco tempo, enquanto um publicitário aposta que consegue fazer qualquer mulher se apaixonar por ele no mesmo período. Os dois iniciam um jogo hilário de interesses opostos.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas",
+    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Donald Petrie",
@@ -12671,22 +12700,27 @@ const filmes = [
     "nome": "Legalmente Loira",
     "ano": 2001,
     "duracao": "1h 36m",
-    "gb": 1.7,
+    "gb": 6,
     "local": "TA",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B6 | S15 | C9 | G4 | H-2 | Sh0.8",
     "situacao": null,
     "sinopse": "Após ser abandonada pelo namorado que busca uma carreira política séria, uma jovem fashionista decide provar sua inteligência ao entrar na rigorosa faculdade de direito de Harvard. Ela enfrenta os preconceitos locais com muito estilo, carisma e leis.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas",
+    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Robert Luketic",
@@ -12703,22 +12737,27 @@ const filmes = [
     "nome": "Meninas Malvadas",
     "ano": 2004,
     "duracao": "1h 37m",
-    "gb": 1.8,
+    "gb": 5.4,
     "local": "TA",
-    "codec": "x265",
-    "perfilCor": null,
+    "codec": "HEVC",
+    "perfilCor": "HDR",
     "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
     "situacao": null,
     "sinopse": "Uma jovem que cresceu na África e sempre estudou em casa precisa se adaptar à caótica selva social de uma escola pública americana. Ela entra para o grupo das garotas mais populares e cruéis do colégio, dando início a uma divertida guerra de fofocas.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas",
+    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Mark Waters",
@@ -13755,7 +13794,7 @@ const filmes = [
     "ano": 1953,
     "duracao": "02:13:32",
     "gb": 2.34,
-    "local": "TR",
+    "local": "TA",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B2 | S7 | C8 | G7 | H-3 | Sh1.5",
@@ -13786,9 +13825,9 @@ const filmes = [
     "nome": "Paixão de Cristo",
     "ano": 2004,
     "duracao": "02:06:32",
-    "gb": 1.91,
-    "local": "TR",
-    "codec": null,
+    "gb": 5.2,
+    "local": "TA",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B3 | S3 | C8 | G6 | H-1 | Sh1.2",
     "situacao": null,
@@ -13819,7 +13858,7 @@ const filmes = [
     "ano": 1951,
     "duracao": "02h 51m",
     "gb": 1.37,
-    "local": "TR",
+    "local": "TA",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B2 | S7 | C8 | G6 | H-2 | Sh1",
@@ -14217,22 +14256,27 @@ const filmes = [
     "nome": "Sem Reservas",
     "ano": 2007,
     "duracao": "1h 44m",
-    "gb": 2.3,
+    "gb": 5.3,
     "local": "TA",
-    "codec": "x265",
+    "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B2 | S5 | C8 | G6 | H-1 | Sh1.5",
     "situacao": null,
     "sinopse": "A rotina perfeitamente regrada e fria de uma chef de cozinha obsessiva de um badalado restaurante de Nova York vira de cabeça para baixo com a morte de sua irmã. Ela precisa cuidar de sua sobrinha pequena e lidar com a chegada de um subchef extrovertido e alegre.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Gastronômica",
+    "colecaoTipo": "Coleção Gastronômica; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Gastronômica",
         "raw": "Coleção Gastronômica"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Scott Hicks",
@@ -14824,7 +14868,7 @@ const filmes = [
     "nome": "Karatê Kid 1",
     "ano": 1984,
     "duracao": "02h 06m",
-    "gb": 1.9,
+    "gb": 5.3,
     "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
@@ -14833,13 +14877,18 @@ const filmes = [
     "sinopse": "O jovem Daniel LaRusso muda-se para uma nova cidade e torna-se alvo de uma gangue de valentões caratecas de uma academia violenta. Ele encontra apoio no humilde mestre de artes marciais Sr. Miyagi, que o ensina que o caratê é sobre equilíbrio, respeito e defesa.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid",
+    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
     "ordem": "KK 01",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -14856,7 +14905,7 @@ const filmes = [
     "nome": "Karatê Kid 2",
     "ano": 1986,
     "duracao": "01h 53m",
-    "gb": 1.7,
+    "gb": 5.2,
     "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
@@ -14865,13 +14914,18 @@ const filmes = [
     "sinopse": "Daniel viaja com o Sr. Miyagi para Okinawa, no Japão, para visitar o pai moribundo do velho mestre. Lá, Miyagi reencontra um antigo e violento rival, arrastando Daniel para um confronto mortal onde a honra e as tradições locais estão em jogo.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid",
+    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
     "ordem": "KK 02",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -14888,7 +14942,7 @@ const filmes = [
     "nome": "Karatê Kid 3",
     "ano": 1986,
     "duracao": "01h 52m",
-    "gb": 1.7,
+    "gb": 5,
     "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
@@ -14897,13 +14951,18 @@ const filmes = [
     "sinopse": "O mestre da violenta academia Cobra Kai busca vingança contra Daniel e o Sr. Miyagi contratando um carateca brutal para derrotar o jovem no torneio. Sob forte pressão psicológica, Daniel entra em conflito com Miyagi antes de descobrir o verdadeiro significado do combate.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid",
+    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
     "ordem": "KK 03",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -16262,9 +16321,9 @@ const filmes = [
     "nomeOriginal": "Les Diaboliques",
     "ano": 1955,
     "duracao": "01h 57m",
-    "gb": 1.8,
-    "local": "TF",
-    "codec": null,
+    "gb": 8,
+    "local": "TA",
+    "codec": "H264",
     "perfilCor": null,
     "presetElmedia": "B2 | S0 | C6 | G2 | H0 | Sh1.5",
     "situacao": null,
@@ -16279,13 +16338,18 @@ const filmes = [
     "ator6": "Pierre Larquey",
     "origem": "colecoes",
     "genero": null,
-    "colecaoTipo": "Coleção Noir",
+    "colecaoTipo": "Coleção Noir; Coleção Atualização",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Noir",
         "raw": "Coleção Noir"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Atualização",
+        "raw": "Coleção Atualização"
       }
     ]
   },
@@ -16759,15 +16823,9 @@ const filmes = [
     "sinopse": "Em um passeio num parque de diversões Josh acaba barrado na montanha-russa. Revoltado, ele pede à máquina dos desejos para ser grande. No dia seguinte o pedido foi realizado e a mãe o expulsa de casa, pois não conhece aquele estranho de trinta anos. Josh, porém, continua sendo apenas uma criança e agora precisa aprender a se relacionar no mundo dos adultos.",
     "genero": "Filmes Família",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Penny Marshall",
     "ator1": "Tom Hanks",
     "ator2": "Elizabeth Perkins",
@@ -19844,18 +19902,13 @@ const filmes = [
     "sinopse": "O psiquiatra Hector está cansado de sua vida e dos problemas de seus pacientes. Ele, na verdade, se sente frustrado por não conseguir ajudar seus pacientes a encontrarem a felicidade. Com o incentivo da esposa Clara, ele faz uma viagem sozinho ao redor do mundo, em busca de novas experiências. Durante a viagem, ele questiona as pessoas sobre o que as faz feliz e se dá conta que precisa questionar-se a si mesmo.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Renovação; Coleção Novo",
+    "colecaoTipo": "Coleção Renovação",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Renovação",
         "raw": "Coleção Renovação"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Peter Chelsom",
@@ -19957,7 +20010,7 @@ const filmes = [
     "ano": 1988,
     "duracao": "01:37:45",
     "gb": 1.2,
-    "local": "TA",
+    "local": "TR",
     "codec": "x265",
     "perfilCor": null,
     "presetElmedia": "B-1 | S8 | C10 | G8 | H0 | Sh1.4",
@@ -19965,15 +20018,9 @@ const filmes = [
     "sinopse": "Numa pacata cidade do interior americano, dois pares de gêmeas nascem na mesma hora. Mas a enfermeira se confunde e troca os bebês. Quarenta anos depois seus caminhos se cruzam no luxuoso Plaza Hotel em Nova York. O resultado é uma loucura total que vai fazer você rir como nunca.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Jim Abrahams",
     "ator1": "Bette Midler",
     "ator2": "Lily Tomlin",
@@ -19989,7 +20036,7 @@ const filmes = [
     "ano": 1988,
     "duracao": "01h 46m",
     "gb": 6,
-    "local": "TA",
+    "local": "TR",
     "codec": "HEVC",
     "perfilCor": null,
     "presetElmedia": "B1 | S4 | C6 | G5 | H1 | Sh1.25",
@@ -19997,15 +20044,9 @@ const filmes = [
     "sinopse": "Por acaso, Julius e Vincent descobrem que são irmãos gêmeos. O primeiro é alto, loiro, calmo, enquanto o segundo é um charlatão baixinho e moreno. Juntos, eles vão ver como a educação em famílias diferentes moldaram suas personalidades opostas.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Novo",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
-      }
-    ],
+    "tags": [],
     "diretor": "Ivan Reitman",
     "ator1": "Arnold Schwarzenegger",
     "ator2": "Danny DeVito",
@@ -20055,18 +20096,13 @@ const filmes = [
     "sinopse": "Um jovem americano e uma estudante francesa, se conhecem no trem para Viena. Ele a convence a desembarcar em Viena e gradativamente vão se envolvendo em uma paixão crescente. Mas no dia seguinte cada um precisará ir para seus destinos.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Before; Coleção Novo",
+    "colecaoTipo": "Franquia - Before",
     "ordem": "BS 01",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Before",
         "raw": "Franquia - Before"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Richard Linklater",
@@ -20092,18 +20128,13 @@ const filmes = [
     "sinopse": "Após nove anos, ele, agora escritor e ela, ambientalista - reencontram-se em Paris. Apesar de ambos estarem comprometidos com outras pessoas, parece que ainda há um forte sentimento entre eles.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Before; Coleção Novo",
+    "colecaoTipo": "Franquia - Before",
     "ordem": "BS 02",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Before",
         "raw": "Franquia - Before"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Novo",
-        "raw": "Coleção Novo"
       }
     ],
     "diretor": "Richard Linklater",
@@ -20129,6 +20160,32 @@ const filmes = [
     "sinopse": "Frank Farmer, um guarda-costas altamente eficiente e caro, é contratado para proteger Rachel Marron, uma grande cantora e atriz que está recebendo cartas anônimas e ameaçadoras. Frank é um ex-agente do Serviço Secreto que ainda não se perdoou do sentimento de culpa em relação à sua inabilidade de proteger o presidente Reagan, que quase foi assassinado por John Hinckley. Frank e Rachel se apaixonam, mas ele não deixa este amor evoluir, pois quando estão juntos Rachel fica vulnerável. Paralelamente, novos atentados acontecem.",
     "genero": "Romance",
     "origem": "genero",
+    "colecaoTipo": null,
+    "ordem": null,
+    "tags": [],
+    "diretor": "Mick Jackson",
+    "ator1": "Kevin Costner",
+    "ator2": "Whitney Houston",
+    "ator3": "Gary Kemp",
+    "ator4": "Bill Cobbs",
+    "ator5": "Ralph Waite",
+    "ator6": "Tomas Arana",
+    "nomeOriginal": "The Bodyguard"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/118F7jnwejcCdnLmCBEzNFoLJq2CDWNtE",
+    "nome": "Questão de Tempo",
+    "ano": 2013,
+    "duracao": "02h 03m",
+    "gb": 5.8,
+    "local": "TF",
+    "codec": "HEVC",
+    "perfilCor": null,
+    "presetElmedia": "B1 | S7 | C6 | G8 | H0 | Sh1.4",
+    "situacao": null,
+    "sinopse": "Ao completar 21 anos, Tim descobre que pode viajar no tempo e mudar o passado. Depois de usar o poder para conseguir uma namorada, ele precisa aprender a lidar com consequências disso.",
+    "genero": "Romance",
+    "origem": "genero",
     "colecaoTipo": "Coleção Novo",
     "ordem": null,
     "tags": [
@@ -20138,14 +20195,14 @@ const filmes = [
         "raw": "Coleção Novo"
       }
     ],
-    "diretor": "Mick Jackson",
-    "ator1": "Kevin Costner",
-    "ator2": "Whitney Houston",
-    "ator3": "Gary Kemp",
-    "ator4": "Bill Cobbs",
-    "ator5": "Ralph Waite",
-    "ator6": "Tomas Arana",
-    "nomeOriginal": "The Bodyguard"
+    "diretor": "Richard Curtis",
+    "ator1": "Domhnall Gleeson",
+    "ator2": "Rachel McAdams",
+    "ator3": "Bill Nighy",
+    "ator4": "Tom Hollander",
+    "ator5": "Margot Robbie",
+    "ator6": "Lydia Wilson",
+    "nomeOriginal": "About Time"
   }
 ];
 
