@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#144d1e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Paciência Spider</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #144d1e;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  #app {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(ellipse at center, #256e2f 0%, #195722 65%, #0f3d16 100%);
+    overflow: hidden;
+    transform-origin: top left;
+  }
+
+  #app.rotated {
+    width: 100vh;
+    height: 100vw;
+    transform: rotate(90deg) translateY(-100%);
+  }
+
+  #tableau {
+    position: absolute;
+    top: 3.5%;
+    left: 2.5%;
+    width: 83%;
+    height: 93%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.1%;
+  }
+
+  .column {
+    position: relative;
+    flex: 1;
+    height: 100%;
+    border-radius: 6px;
+  }
+
+  .column-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 0.7;
+    border-radius: 6px;
+    border: 1px dashed rgba(255, 255, 255, 0.14);
+    pointer-events: none;
+  }
+
+  #right-panel {
+    position: absolute;
+    top: 3.5%;
+    right: 2.5%;
+    width: 10%;
+    height: 93%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+  }
+
+  #foundations {
+    position: relative;
+    width: 82%;
+    aspect-ratio: 0.7;
+    pointer-events: auto;
+  }
+
+  .foundation-card {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 0.7;
+    transition: top 0.25s ease;
+  }
+
+  #stock-area {
+    position: relative;
+    width: 82%;
+    aspect-ratio: 0.7;
+    margin-bottom: 18%;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+
+  .stock-pile {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 0.7;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.45);
+    transition: transform 0.15s ease;
+  }
+
+  .stock-pile:active {
+    transform: scale(0.96);
+  }
+
+  .card {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    aspect-ratio: 0.7;
+    border-radius: 6px;
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    cursor: pointer;
+    transition: box-shadow 0.15s ease;
+  }
+
+  .card.face-down {
+    background: #1f6b7c;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5), inset 0 0 0 1.5px #e8f1f2;
+  }
+
+  .card.face-down::after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background-color: #217385;
+    background-image: 
+      radial-gradient(rgba(255, 255, 255, 0.28) 1px, transparent 1px),
+      radial-gradient(rgba(255, 255, 255, 0.28) 1px, #217385 1px);
+    background-size: 8px 8px;
+    background-position: 0 0, 4px 4px;
+  }
+
+  .card.spade { color: #141414; }
+  .card.heart { color: #d61c1c; }
+
+  .card-header {
+    position: absolute;
+    top: 3%;
+    left: 6%;
+    right: 6%;
+    height: 25%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 1;
+    font-weight: 800;
+  }
+
+  .card-rank {
+    font-size: clamp(11px, 2.3vw, 22px);
+    letter-spacing: -0.05em;
+  }
+
+  .card-mini-suit {
+    font-size: clamp(10px, 2.0vw, 19px);
+  }
+
+  .card-body {
+    position: absolute;
+    top: 28%;
+    left: 8%;
+    right: 8%;
+    bottom: 6%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .center-pip {
+    font-size: clamp(18px, 4.4vw, 44px);
+    line-height: 1;
+  }
+
+  .court-frame {
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid #c9a227;
+    border-radius: 3px;
+    background: #fffdf5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .court-frame svg {
+    width: 96%;
+    height: 96%;
+  }
+
+  .card.hint-highlight, .column.hint-highlight .column-placeholder, #stock-area.hint-highlight {
+    box-shadow: 0 0 0 3px #ffd54f, 0 0 16px #ffca28 !important;
+    z-index: 500 !important;
+  }
+
+  #drag-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1000;
+  }
+
+  .drag-stack {
+    position: absolute;
+    pointer-events: none;
+  }
+
+  .drag-stack .card {
+    box-shadow: 0 8px 18px rgba(0,0,0,0.55), inset 0 0 0 1px rgba(0,0,0,0.2);
+  }
+
+  #bottom-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 54px;
+    background: rgba(12, 34, 16, 0.92);
+    backdrop-filter: blur(6px);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 4%;
+    z-index: 2000;
+    transform: translateY(100%);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  #bottom-bar.visible {
+    transform: translateY(0);
+  }
+
+  .nav-btn {
+    background: none;
+    border: none;
+    color: #f0f4f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s, opacity 0.15s;
+  }
+
+  .nav-btn:active {
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  .nav-btn:disabled {
+    opacity: 0.35;
+    pointer-events: none;
+  }
+
+  .nav-btn svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  #win-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+    color: #fff;
+    gap: 18px;
+  }
+
+  #win-overlay.show {
+    display: flex;
+  }
+
+  #win-overlay h1 {
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+  }
+
+  #win-btn {
+    background: #2e8b3c;
+    color: #fff;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  }
+
+  #toast {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-60px);
+    background: rgba(15, 25, 17, 0.9);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 13px;
+    border: 1px solid rgba(255,255,255,0.15);
+    z-index: 2500;
+    transition: transform 0.25s ease;
+    pointer-events: none;
+  }
+
+  #toast.show {
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<div id="app">
+  <div id="tableau"></div>
+
+  <div id="right-panel">
+    <div id="foundations"></div>
+    <div id="stock-area" title="Distribuir cartas"></div>
+  </div>
+
+  <div id="drag-layer"></div>
+  <div id="toast"></div>
+
+  <div id="bottom-bar">
+    <button class="nav-btn" id="btn-new">
+      <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M12 8c-2 2.5-4 4-4 6a2.5 2.5 0 0 0 4 2 2.5 2.5 0 0 0 4-2c0-2-2-3.5-4-6z"/></svg>
+      <span>Novo Jogo</span>
+    </button>
+    <button class="nav-btn" id="btn-hint">
+      <svg viewBox="0 0 24 24"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+      <span>Dica</span>
+    </button>
+    <button class="nav-btn" id="btn-undo">
+      <svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5v0a5.5 5.5 0 0 1-5.5 5.5H11"/></svg>
+      <span>Desfazer</span>
+    </button>
+    <button class="nav-btn" id="btn-redo">
+      <svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5v0A5.5 5.5 0 0 0 9.5 20H13"/></svg>
+      <span>Refazer</span>
+    </button>
+    <button class="nav-btn" id="btn-exit">
+      <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+      <span>Sair</span>
+    </button>
+  </div>
+
+  <div id="win-overlay">
+    <h1>Parabéns! Você venceu!</h1>
+    <button id="win-btn">Jogar Novamente</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  const appEl = document.getElementById('app');
+  const tableauEl = document.getElementById('tableau');
+  const foundationsEl = document.getElementById('foundations');
+  const stockAreaEl = document.getElementById('stock-area');
+  const dragLayerEl = document.getElementById('drag-layer');
+  const bottomBarEl = document.getElementById('bottom-bar');
+  const toastEl = document.getElementById('toast');
+  const winOverlayEl = document.getElementById('win-overlay');
+
+  const btnNew = document.getElementById('btn-new');
+  const btnHint = document.getElementById('btn-hint');
+  const btnUndo = document.getElementById('btn-undo');
+  const btnRedo = document.getElementById('btn-redo');
+  const btnExit = document.getElementById('btn-exit');
+  const winBtn = document.getElementById('win-btn');
+
+  let columns = [];
+  let stock = [];
+  let completed = [];
+  let undoStack = [];
+  let redoStack = [];
+  let isRotated = false;
+  let toastTimer = null;
+
+  const RANK_LABELS = {
+    1: 'A', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: '7',
+    8: '8', 9: '9', 10: '10', 11: 'J', 12: 'Q', 13: 'K'
+  };
+
+  const SUIT_SYMBOLS = {
+    spade: '♠',
+    heart: '♥'
+  };
+
+  function getCourtSVG(rank, suit) {
+    const mainColor = suit === 'heart' ? '#d61c1c' : '#181818';
+    const gold = '#e5b822';
+    const blue = '#1f5e8c';
+    const sym = SUIT_SYMBOLS[suit];
+
+    if (rank === 13) {
+      return `<svg viewBox="0 0 100 120">
+        <rect x="14" y="58" width="72" height="58" rx="8" fill="${mainColor}"/>
+        <path d="M26 58 L50 96 L74 58 Z" fill="${gold}"/>
+        <path d="M36 58 L50 82 L64 58 Z" fill="${blue}"/>
+        <circle cx="50" cy="40" r="17" fill="#f7d7b5" stroke="#222" stroke-width="2"/>
+        <path d="M33 38 Q30 52 38 56 Q50 60 62 56 Q70 52 67 38" fill="none" stroke="#eee" stroke-width="4"/>
+        <path d="M28 26 L34 10 L44 22 L50 8 L56 22 L66 10 L72 26 Z" fill="${gold}" stroke="#222" stroke-width="2"/>
+        <circle cx="44" cy="38" r="2" fill="#222"/><circle cx="56" cy="38" r="2" fill="#222"/>
+        <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
+      </svg>`;
+    }
+    if (rank === 12) {
+      return `<svg viewBox="0 0 100 120">
+        <path d="M16 116 Q18 62 50 62 Q82 62 84 116 Z" fill="${mainColor}"/>
+        <path d="M32 64 L50 94 L68 64 Z" fill="${gold}"/>
+        <path d="M30 34 Q24 58 34 66 L66 66 Q76 58 70 34 Z" fill="#4a2e15"/>
+        <circle cx="50" cy="42" r="16" fill="#f9dec0" stroke="#222" stroke-width="2"/>
+        <path d="M32 28 L38 14 L50 24 L62 14 L68 28 Z" fill="${gold}" stroke="#222" stroke-width="2"/>
+        <circle cx="44" cy="40" r="2" fill="#222"/><circle cx="56" cy="40" r="2" fill="#222"/>
+        <path d="M46 49 Q50 52 54 49" fill="none" stroke="#c92a2a" stroke-width="2"/>
+        <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
+      </svg>`;
+    }
+    return `<svg viewBox="0 0 100 120">
+      <rect x="16" y="60" width="68" height="56" rx="8" fill="${blue}"/>
+      <path d="M24 60 L50 95 L76 60 Z" fill="${mainColor}"/>
+      <rect x="44" y="60" width="12" height="56" fill="${gold}"/>
+      <circle cx="50" cy="42" r="16" fill="#f7d7b5" stroke="#222" stroke-width="2"/>
+      <path d="M30 28 Q50 14 70 28 L66 34 Q50 24 34 34 Z" fill="${mainColor}" stroke="#222" stroke-width="2"/>
+      <circle cx="44" cy="41" r="2" fill="#222"/><circle cx="56" cy="41" r="2" fill="#222"/>
+      <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
+    </svg>`;
+  }
+
+  function checkOrientation() {
+    const portrait = window.innerHeight > window.innerWidth;
+    isRotated = portrait;
+    if (portrait) {
+      appEl.classList.add('rotated');
+    } else {
+      appEl.classList.remove('rotated');
+    }
+    render();
+  }
+
+  function tryLockLandscape() {
+    if (screen.orientation && screen.orientation.lock) {
+      screen.orientation.lock('landscape').catch(() => {});
+    }
+  }
+
+  function getAppPoint(clientX, clientY) {
+    if (!isRotated) {
+      return { x: clientX, y: clientY };
+    }
+    return {
+      x: clientY,
+      y: window.innerWidth - clientX
+    };
+  }
+
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toastEl.classList.remove('show');
+    }, 2000);
+  }
+
+  function shuffleFisherYates(array) {
+    const arr = array.slice();
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  function createDeck() {
+    const deck = [];
+    const suits = ['spade', 'heart'];
+    let idCounter = 1;
+    for (let copy = 0; copy < 4; copy++) {
+      for (const suit of suits) {
+        for (let rank = 1; rank <= 13; rank++) {
+          deck.push({ id: idCounter++, suit, rank, faceUp: false });
+        }
+      }
+    }
+    return shuffleFisherYates(deck);
+  }
+
+  function cloneState() {
+    return {
+      columns: columns.map(col => col.map(c => ({ ...c }))),
+      stock: stock.map(c => ({ ...c })),
+      completed: completed.slice()
+    };
+  }
+
+  function saveSnapshot() {
+    undoStack.push(cloneState());
+    if (undoStack.length > 100) undoStack.shift();
+    redoStack = [];
+    updateButtons();
+  }
+
+  function undo() {
+    if (undoStack.length === 0) return;
+    redoStack.push(cloneState());
+    const prev = undoStack.pop();
+    columns = prev.columns;
+    stock = prev.stock;
+    completed = prev.completed;
+    updateButtons();
+    render();
+  }
+
+  function redo() {
+    if (redoStack.length === 0) return;
+    undoStack.push(cloneState());
+    const next = redoStack.pop();
+    columns = next.columns;
+    stock = next.stock;
+    completed = next.completed;
+    updateButtons();
+    render();
+  }
+
+  function updateButtons() {
+    btnUndo.disabled = undoStack.length === 0;
+    btnRedo.disabled = redoStack.length === 0;
+  }
+
+  function initGame() {
+    const deck = createDeck();
+    columns = Array.from({ length: 10 }, () => []);
+    completed = [];
+    undoStack = [];
+    redoStack = [];
+    winOverlayEl.classList.remove('show');
+
+    let idx = 0;
+    for (let c = 0; c < 10; c++) {
+      const count = c < 4 ? 6 : 5;
+      for (let i = 0; i < count; i++) {
+        const card = deck[idx++];
+        card.faceUp = (i === count - 1);
+        columns[c].push(card);
+      }
+    }
+
+    stock = deck.slice(idx);
+    updateButtons();
+    render();
+  }
+
+  function canMoveStack(colIndex, cardIndex) {
+    const col = columns[colIndex];
+    if (!col[cardIndex] || !col[cardIndex].faceUp) return false;
+    for (let i = cardIndex; i < col.length - 1; i++) {
+      const curr = col[i];
+      const next = col[i + 1];
+      if (curr.suit !== next.suit || curr.rank !== next.rank + 1) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function canDropOnColumn(movingCard, targetColIndex) {
+    const targetCol = columns[targetColIndex];
+    if (targetCol.length === 0) return true;
+    const topCard = targetCol[targetCol.length - 1];
+    return topCard.rank === movingCard.rank + 1;
+  }
+
+  function checkCompletedRuns() {
+    let foundAny = false;
+    for (let c = 0; c < 10; c++) {
+      const col = columns[c];
+      if (col.length < 13) continue;
+      const start = col.length - 13;
+      const topCard = col[start];
+      if (!topCard.faceUp || topCard.rank !== 13) continue;
+
+      let isComplete = true;
+      for (let i = 0; i < 13; i++) {
+        const card = col[start + i];
+        if (!card.faceUp || card.suit !== topCard.suit || card.rank !== 13 - i) {
+          isComplete = false;
+          break;
+        }
+      }
+
+      if (isComplete) {
+        col.splice(start, 13);
+        completed.push(topCard.suit);
+        if (col.length > 0 && !col[col.length - 1].faceUp) {
+          col[col.length - 1].faceUp = true;
+        }
+        foundAny = true;
+      }
+    }
+
+    if (completed.length === 8) {
+      setTimeout(() => winOverlayEl.classList.add('show'), 300);
+    }
+    return foundAny;
+  }
+
+  function executeMove(fromCol, fromIdx, toCol) {
+    saveSnapshot();
+    const moving = columns[fromCol].splice(fromIdx);
+    columns[toCol].push(...moving);
+    if (columns[fromCol].length > 0 && !columns[fromCol][columns[fromCol].length - 1].faceUp) {
+      columns[fromCol][columns[fromCol].length - 1].faceUp = true;
+    }
+    checkCompletedRuns();
+    render();
+  }
+
+  function autoMove(fromCol, fromIdx) {
+    if (!canMoveStack(fromCol, fromIdx)) return false;
+    const movingCard = columns[fromCol][fromIdx];
+
+    let bestCol = -1;
+    let bestScore = -1;
+
+    for (let c = 0; c < 10; c++) {
+      if (c === fromCol) continue;
+      if (!canDropOnColumn(movingCard, c)) continue;
+
+      const targetCol = columns[c];
+      let score = 0;
+      if (targetCol.length > 0) {
+        const top = targetCol[targetCol.length - 1];
+        score = (top.suit === movingCard.suit) ? 100 : 50;
+        if (top.suit === movingCard.suit) {
+          let streak = 1;
+          for (let i = targetCol.length - 1; i > 0; i--) {
+            if (targetCol[i].faceUp && targetCol[i - 1].faceUp &&
+                targetCol[i - 1].suit === targetCol[i].suit &&
+                targetCol[i - 1].rank === targetCol[i].rank + 1) {
+              streak++;
+            } else break;
+          }
+          score += streak;
+        }
+      } else {
+        score = 10;
+      }
+
+      if (score > bestScore) {
+        bestScore = score;
+        bestCol = c;
+      }
+    }
+
+    if (bestCol !== -1) {
+      executeMove(fromCol, fromIdx, bestCol);
+      return true;
+    }
+    return false;
+  }
+
+  function dealStock() {
+    if (stock.length === 0) return;
+    if (columns.some(col => col.length === 0)) {
+      showToast('Preencha as colunas vazias antes de distribuir');
+      return;
+    }
+
+    saveSnapshot();
+    for (let c = 0; c < 10; c++) {
+      if (stock.length > 0) {
+        const card = stock.pop();
+        card.faceUp = true;
+        columns[c].push(card);
+      }
+    }
+    checkCompletedRuns();
+    render();
+  }
+
+  function showHint() {
+    clearHighlights();
+    const moves = [];
+
+    for (let c = 0; c < 10; c++) {
+      const col = columns[c];
+      for (let i = 0; i < col.length; i++) {
+        if (!canMoveStack(c, i)) continue;
+        if (i > 0 && col[i - 1].faceUp && col[i - 1].suit === col[i].suit && col[i - 1].rank === col[i].rank + 1) {
+          continue;
+        }
+        const movingCard = col[i];
+        for (let t = 0; t < 10; t++) {
+          if (t === c) continue;
+          if (canDropOnColumn(movingCard, t)) {
+            const targetCol = columns[t];
+            let priority = 1;
+            if (targetCol.length > 0) {
+              priority = (targetCol[targetCol.length - 1].suit === movingCard.suit) ? 3 : 2;
+            }
+            moves.push({ fromCol: c, fromIdx: i, toCol: t, priority });
+          }
+        }
+      }
+    }
+
+    if (moves.length > 0) {
+      moves.sort((a, b) => b.priority - a.priority);
+      const best = moves[0];
+      const fromColEl = tableauEl.children[best.fromCol];
+      const toColEl = tableauEl.children[best.toCol];
+
+      const cardsInCol = fromColEl.querySelectorAll('.card');
+      for (let k = best.fromIdx; k < cardsInCol.length; k++) {
+        cardsInCol[k].classList.add('hint-highlight');
+      }
+
+      const targetCards = toColEl.querySelectorAll('.card');
+      if (targetCards.length > 0) {
+        targetCards[targetCards.length - 1].classList.add('hint-highlight');
+      } else {
+        toColEl.classList.add('hint-highlight');
+      }
+
+      setTimeout(clearHighlights, 1400);
+    } else if (stock.length > 0) {
+      stockAreaEl.classList.add('hint-highlight');
+      setTimeout(clearHighlights, 1400);
+    } else {
+      showToast('Nenhum movimento disponível');
+    }
+  }
+
+  function clearHighlights() {
+    document.querySelectorAll('.hint-highlight').forEach(el => el.classList.remove('hint-highlight'));
+  }
+
+  function createCardElement(card) {
+    const el = document.createElement('div');
+    el.className = 'card ' + (card.faceUp ? card.suit : 'face-down');
+    if (!card.faceUp) return el;
+
+    const rankStr = RANK_LABELS[card.rank];
+    const suitStr = SUIT_SYMBOLS[card.suit];
+
+    const header = document.createElement('div');
+    header.className = 'card-header';
+    header.innerHTML = `<span class="card-rank">${rankStr}</span><span class="card-mini-suit">${suitStr}</span>`;
+    el.appendChild(header);
+
+    const body = document.createElement('div');
+    body.className = 'card-body';
+    if (card.rank >= 11) {
+      body.innerHTML = `<div class="court-frame">${getCourtSVG(card.rank, card.suit)}</div>`;
+    } else {
+      body.innerHTML = `<span class="center-pip">${suitStr}</span>`;
+    }
+    el.appendChild(body);
+
+    return el;
+  }
+
+  function render() {
+    tableauEl.innerHTML = '';
+    const appRect = isRotated
+      ? { width: window.innerHeight, height: window.innerWidth }
+      : { width: window.innerWidth, height: window.innerHeight };
+
+    const tableauHeight = appRect.height * 0.93;
+    const colWidth = (appRect.width * 0.83 - (appRect.width * 0.011 * 9)) / 10;
+    const cardHeight = colWidth / 0.7;
+
+    columns.forEach((col, cIdx) => {
+      const colEl = document.createElement('div');
+      colEl.className = 'column';
+      colEl.dataset.col = cIdx;
+
+      const ph = document.createElement('div');
+      ph.className = 'column-placeholder';
+      colEl.appendChild(ph);
+
+      if (col.length > 0) {
+        let downStep = Math.min(14, cardHeight * 0.14);
+        let upStep = Math.min(34, cardHeight * 0.34);
+
+        const totalNeeded = () => {
+          let h = cardHeight;
+          for (let i = 0; i < col.length - 1; i++) {
+            h += col[i].faceUp ? upStep : downStep;
+          }
+          return h;
+        };
+
+        if (totalNeeded() > tableauHeight) {
+          const factor = (tableauHeight - cardHeight) / (totalNeeded() - cardHeight);
+          downStep = Math.max(5, downStep * factor);
+          upStep = Math.max(18, upStep * factor);
+        }
+
+        let currentTop = 0;
+        col.forEach((card, cardIdx) => {
+          const cardEl = createCardElement(card);
+          cardEl.style.top = `${currentTop}px`;
+          cardEl.style.zIndex = cardIdx + 1;
+          cardEl.dataset.col = cIdx;
+          cardEl.dataset.idx = cardIdx;
+
+          if (card.faceUp) {
+            attachPointerHandlers(cardEl, cIdx, cardIdx, upStep);
+          }
+
+          colEl.appendChild(cardEl);
+          currentTop += card.faceUp ? upStep : downStep;
+        });
+      }
+
+      tableauEl.appendChild(colEl);
+    });
+
+    foundationsEl.innerHTML = '';
+    completed.forEach((suit, idx) => {
+      const fCard = createCardElement({ rank: 13, suit, faceUp: true });
+      fCard.className += ' foundation-card';
+      fCard.style.top = `${idx * 4}px`;
+      fCard.style.zIndex = idx + 1;
+      foundationsEl.appendChild(fCard);
+    });
+
+    stockAreaEl.innerHTML = '';
+    const dealsLeft = Math.ceil(stock.length / 10);
+    for (let i = 0; i < dealsLeft; i++) {
+      const pile = document.createElement('div');
+      pile.className = 'card face-down stock-pile';
+      pile.style.top = `${-i * 7}px`;
+      pile.style.zIndex = i + 1;
+      stockAreaEl.appendChild(pile);
+    }
+  }
+
+  function attachPointerHandlers(cardEl, colIdx, cardIdx, upStep) {
+    cardEl.addEventListener('pointerdown', (e) => {
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      e.stopPropagation();
+      hideBottomBar();
+
+      if (!canMoveStack(colIdx, cardIdx)) return;
+
+      const startPt = getAppPoint(e.clientX, e.clientY);
+      const colEl = tableauEl.children[colIdx];
+      const allCardEls = Array.from(colEl.querySelectorAll('.card'));
+      const movingEls = allCardEls.slice(cardIdx);
+      const movingData = columns[colIdx].slice(cardIdx);
+
+      let isDragging = false;
+      let dragStackEl = null;
+      let offsetX = 0;
+      let offsetY = 0;
+
+      const firstRect = movingEls[0].getBoundingClientRect();
+      const firstPt = getAppPoint(firstRect.left, firstRect.top);
+      if (isRotated) {
+        const topRightPt = getAppPoint(firstRect.right, firstRect.top);
+        offsetX = startPt.x - topRightPt.x;
+        offsetY = startPt.y - topRightPt.y;
+      } else {
+        offsetX = startPt.x - firstPt.x;
+        offsetY = startPt.y - firstPt.y;
+      }
+
+      const cardWidth = isRotated ? firstRect.height : firstRect.width;
+
+      function onPointerMove(ev) {
+        const pt = getAppPoint(ev.clientX, ev.clientY);
+        const dx = pt.x - startPt.x;
+        const dy = pt.y - startPt.y;
+
+        if (!isDragging && Math.hypot(dx, dy) > 8) {
+          isDragging = true;
+          movingEls.forEach(el => el.style.visibility = 'hidden');
+
+          dragStackEl = document.createElement('div');
+          dragStackEl.className = 'drag-stack';
+          dragStackEl.style.width = `${cardWidth}px`;
+
+          movingData.forEach((c, idx) => {
+            const clone = createCardElement(c);
+            clone.style.top = `${idx * upStep}px`;
+            dragStackEl.appendChild(clone);
+          });
+
+          dragLayerEl.appendChild(dragStackEl);
+        }
+
+        if (isDragging && dragStackEl) {
+          dragStackEl.style.left = `${pt.x - offsetX}px`;
+          dragStackEl.style.top = `${pt.y - offsetY}px`;
+        }
+      }
+
+      function onPointerUp(ev) {
+        window.removeEventListener('pointermove', onPointerMove);
+        window.removeEventListener('pointerup', onPointerUp);
+
+        if (!isDragging) {
+          autoMove(colIdx, cardIdx);
+          return;
+        }
+
+        if (dragStackEl) {
+          dragStackEl.remove();
+        }
+        movingEls.forEach(el => el.style.visibility = 'visible');
+
+        const dropPt = getAppPoint(ev.clientX, ev.clientY);
+        const appW = isRotated ? window.innerHeight : window.innerWidth;
+        const tableauLeft = appW * 0.025;
+        const tableauW = appW * 0.83;
+
+        if (dropPt.x >= tableauLeft && dropPt.x <= tableauLeft + tableauW) {
+          const relX = dropPt.x - tableauLeft;
+          const targetCol = Math.min(9, Math.max(0, Math.floor((relX / tableauW) * 10)));
+          if (targetCol !== colIdx && canDropOnColumn(movingData[0], targetCol)) {
+            executeMove(colIdx, cardIdx, targetCol);
+          }
+        }
+      }
+
+      window.addEventListener('pointermove', onPointerMove);
+      window.addEventListener('pointerup', onPointerUp);
+    });
+  }
+
+  function toggleBottomBar() {
+    bottomBarEl.classList.toggle('visible');
+  }
+
+  function hideBottomBar() {
+    bottomBarEl.classList.remove('visible');
+  }
+
+  appEl.addEventListener('pointerdown', (e) => {
+    tryLockLandscape();
+    if (e.target.closest('#bottom-bar') || e.target.closest('#win-overlay')) return;
+    if (e.target.closest('#stock-area')) {
+      hideBottomBar();
+      dealStock();
+      return;
+    }
+    if (!e.target.closest('.card')) {
+      toggleBottomBar();
+    }
+  });
+
+  btnNew.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hideBottomBar();
+    initGame();
+  });
+
+  btnHint.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hideBottomBar();
+    showHint();
+  });
+
+  btnUndo.addEventListener('click', (e) => {
+    e.stopPropagation();
+    undo();
+  });
+
+  btnRedo.addEventListener('click', (e) => {
+    e.stopPropagation();
+    redo();
+  });
+
+  btnExit.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    }
+    window.close();
+    setTimeout(() => {
+      if (window.history.length > 1) {
+        window.history.back();
+      } else {
+        window.location.href = 'about:blank';
+      }
+    }, 150);
+  });
+
+  winBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    initGame();
+  });
+
+  window.addEventListener('resize', checkOrientation);
+  window.addEventListener('orientationchange', checkOrientation);
+
+  checkOrientation();
+  initGame();
+})();
+</script>
+</body>
+</html>
