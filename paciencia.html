@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#144d1e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -30,28 +30,20 @@
     position: fixed;
     top: 0;
     left: 0;
-    width: 100vw;
-    height: 100vh;
     background: radial-gradient(ellipse at center, #256e2f 0%, #195722 65%, #0f3d16 100%);
     overflow: hidden;
     transform-origin: top left;
   }
 
-  #app.rotated {
-    width: 100vh;
-    height: 100vw;
-    transform: rotate(90deg) translateY(-100%);
-  }
-
   #tableau {
     position: absolute;
-    top: 3.5%;
-    left: 2.5%;
-    width: 83%;
-    height: 93%;
+    top: 3%;
+    left: 2%;
+    width: 84%;
+    height: 94%;
     display: flex;
     justify-content: space-between;
-    gap: 1.1%;
+    gap: 1%;
   }
 
   .column {
@@ -68,16 +60,16 @@
     width: 100%;
     aspect-ratio: 0.7;
     border-radius: 6px;
-    border: 1px dashed rgba(255, 255, 255, 0.14);
+    border: 1px dashed rgba(255, 255, 255, 0.16);
     pointer-events: none;
   }
 
   #right-panel {
     position: absolute;
-    top: 3.5%;
-    right: 2.5%;
+    top: 3%;
+    right: 2%;
     width: 10%;
-    height: 93%;
+    height: 94%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -87,7 +79,7 @@
 
   #foundations {
     position: relative;
-    width: 82%;
+    width: 86%;
     aspect-ratio: 0.7;
     pointer-events: auto;
   }
@@ -102,9 +94,9 @@
 
   #stock-area {
     position: relative;
-    width: 82%;
+    width: 86%;
     aspect-ratio: 0.7;
-    margin-bottom: 18%;
+    margin-bottom: 12%;
     pointer-events: auto;
     cursor: pointer;
   }
@@ -130,7 +122,7 @@
     aspect-ratio: 0.7;
     border-radius: 6px;
     background: #ffffff;
-    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(0, 0, 0, 0.16);
     overflow: hidden;
     cursor: pointer;
     transition: box-shadow 0.15s ease;
@@ -160,57 +152,38 @@
 
   .card-header {
     position: absolute;
-    top: 3%;
-    left: 6%;
-    right: 6%;
-    height: 25%;
+    top: 2%;
+    left: 5%;
+    right: 5%;
+    height: 30%;
     display: flex;
     justify-content: space-between;
     align-items: center;
     line-height: 1;
-    font-weight: 800;
+    font-weight: 900;
   }
 
   .card-rank {
-    font-size: clamp(11px, 2.3vw, 22px);
-    letter-spacing: -0.05em;
+    letter-spacing: -0.06em;
   }
 
   .card-mini-suit {
-    font-size: clamp(10px, 2.0vw, 19px);
+    line-height: 1;
   }
 
   .card-body {
     position: absolute;
-    top: 28%;
-    left: 8%;
-    right: 8%;
-    bottom: 6%;
+    top: 32%;
+    left: 6%;
+    right: 6%;
+    bottom: 5%;
     display: flex;
     align-items: center;
     justify-content: center;
   }
 
   .center-pip {
-    font-size: clamp(18px, 4.4vw, 44px);
     line-height: 1;
-  }
-
-  .court-frame {
-    width: 100%;
-    height: 100%;
-    border: 1.5px solid #c9a227;
-    border-radius: 3px;
-    background: #fffdf5;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-  }
-
-  .court-frame svg {
-    width: 96%;
-    height: 96%;
   }
 
   .card.hint-highlight, .column.hint-highlight .column-placeholder, #stock-area.hint-highlight {
@@ -243,7 +216,7 @@
     left: 0;
     width: 100%;
     height: 54px;
-    background: rgba(12, 34, 16, 0.92);
+    background: rgba(12, 34, 16, 0.94);
     backdrop-filter: blur(6px);
     border-top: 1px solid rgba(255, 255, 255, 0.15);
     display: flex;
@@ -418,6 +391,8 @@
   let redoStack = [];
   let isRotated = false;
   let toastTimer = null;
+  let appWidth = 800;
+  let appHeight = 400;
 
   const RANK_LABELS = {
     1: 'A', 2: '2', 3: '3', 4: '4', 5: '5', 6: '6', 7: '7',
@@ -429,54 +404,36 @@
     heart: '♥'
   };
 
-  function getCourtSVG(rank, suit) {
-    const mainColor = suit === 'heart' ? '#d61c1c' : '#181818';
-    const gold = '#e5b822';
-    const blue = '#1f5e8c';
-    const sym = SUIT_SYMBOLS[suit];
-
-    if (rank === 13) {
-      return `<svg viewBox="0 0 100 120">
-        <rect x="14" y="58" width="72" height="58" rx="8" fill="${mainColor}"/>
-        <path d="M26 58 L50 96 L74 58 Z" fill="${gold}"/>
-        <path d="M36 58 L50 82 L64 58 Z" fill="${blue}"/>
-        <circle cx="50" cy="40" r="17" fill="#f7d7b5" stroke="#222" stroke-width="2"/>
-        <path d="M33 38 Q30 52 38 56 Q50 60 62 56 Q70 52 67 38" fill="none" stroke="#eee" stroke-width="4"/>
-        <path d="M28 26 L34 10 L44 22 L50 8 L56 22 L66 10 L72 26 Z" fill="${gold}" stroke="#222" stroke-width="2"/>
-        <circle cx="44" cy="38" r="2" fill="#222"/><circle cx="56" cy="38" r="2" fill="#222"/>
-        <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
-      </svg>`;
+  function getViewportSize() {
+    if (window.visualViewport) {
+      return {
+        w: Math.floor(window.visualViewport.width),
+        h: Math.floor(window.visualViewport.height)
+      };
     }
-    if (rank === 12) {
-      return `<svg viewBox="0 0 100 120">
-        <path d="M16 116 Q18 62 50 62 Q82 62 84 116 Z" fill="${mainColor}"/>
-        <path d="M32 64 L50 94 L68 64 Z" fill="${gold}"/>
-        <path d="M30 34 Q24 58 34 66 L66 66 Q76 58 70 34 Z" fill="#4a2e15"/>
-        <circle cx="50" cy="42" r="16" fill="#f9dec0" stroke="#222" stroke-width="2"/>
-        <path d="M32 28 L38 14 L50 24 L62 14 L68 28 Z" fill="${gold}" stroke="#222" stroke-width="2"/>
-        <circle cx="44" cy="40" r="2" fill="#222"/><circle cx="56" cy="40" r="2" fill="#222"/>
-        <path d="M46 49 Q50 52 54 49" fill="none" stroke="#c92a2a" stroke-width="2"/>
-        <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
-      </svg>`;
-    }
-    return `<svg viewBox="0 0 100 120">
-      <rect x="16" y="60" width="68" height="56" rx="8" fill="${blue}"/>
-      <path d="M24 60 L50 95 L76 60 Z" fill="${mainColor}"/>
-      <rect x="44" y="60" width="12" height="56" fill="${gold}"/>
-      <circle cx="50" cy="42" r="16" fill="#f7d7b5" stroke="#222" stroke-width="2"/>
-      <path d="M30 28 Q50 14 70 28 L66 34 Q50 24 34 34 Z" fill="${mainColor}" stroke="#222" stroke-width="2"/>
-      <circle cx="44" cy="41" r="2" fill="#222"/><circle cx="56" cy="41" r="2" fill="#222"/>
-      <text x="50" y="110" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">${sym}</text>
-    </svg>`;
+    return {
+      w: document.documentElement.clientWidth || window.innerWidth,
+      h: document.documentElement.clientHeight || window.innerHeight
+    };
   }
 
   function checkOrientation() {
-    const portrait = window.innerHeight > window.innerWidth;
+    const vp = getViewportSize();
+    const portrait = vp.h > vp.w;
     isRotated = portrait;
+
     if (portrait) {
-      appEl.classList.add('rotated');
+      appWidth = vp.h;
+      appHeight = vp.w;
+      appEl.style.width = appWidth + 'px';
+      appEl.style.height = appHeight + 'px';
+      appEl.style.transform = 'rotate(90deg) translateY(-100%)';
     } else {
-      appEl.classList.remove('rotated');
+      appWidth = vp.w;
+      appHeight = vp.h;
+      appEl.style.width = appWidth + 'px';
+      appEl.style.height = appHeight + 'px';
+      appEl.style.transform = 'none';
     }
     render();
   }
@@ -493,7 +450,7 @@
     }
     return {
       x: clientY,
-      y: window.innerWidth - clientX
+      y: appHeight - clientX
     };
   }
 
@@ -779,7 +736,7 @@
     document.querySelectorAll('.hint-highlight').forEach(el => el.classList.remove('hint-highlight'));
   }
 
-  function createCardElement(card) {
+  function createCardElement(card, cardWidth) {
     const el = document.createElement('div');
     el.className = 'card ' + (card.faceUp ? card.suit : 'face-down');
     if (!card.faceUp) return el;
@@ -787,18 +744,18 @@
     const rankStr = RANK_LABELS[card.rank];
     const suitStr = SUIT_SYMBOLS[card.suit];
 
+    const rankSize = Math.round(cardWidth * (card.rank === 10 ? 0.34 : 0.40));
+    const miniSuitSize = Math.round(cardWidth * 0.35);
+    const centerPipSize = Math.round(cardWidth * 0.68);
+
     const header = document.createElement('div');
     header.className = 'card-header';
-    header.innerHTML = `<span class="card-rank">${rankStr}</span><span class="card-mini-suit">${suitStr}</span>`;
+    header.innerHTML = `<span class="card-rank" style="font-size:${rankSize}px">${rankStr}</span><span class="card-mini-suit" style="font-size:${miniSuitSize}px">${suitStr}</span>`;
     el.appendChild(header);
 
     const body = document.createElement('div');
     body.className = 'card-body';
-    if (card.rank >= 11) {
-      body.innerHTML = `<div class="court-frame">${getCourtSVG(card.rank, card.suit)}</div>`;
-    } else {
-      body.innerHTML = `<span class="center-pip">${suitStr}</span>`;
-    }
+    body.innerHTML = `<span class="center-pip" style="font-size:${centerPipSize}px">${suitStr}</span>`;
     el.appendChild(body);
 
     return el;
@@ -806,13 +763,11 @@
 
   function render() {
     tableauEl.innerHTML = '';
-    const appRect = isRotated
-      ? { width: window.innerHeight, height: window.innerWidth }
-      : { width: window.innerWidth, height: window.innerHeight };
 
-    const tableauHeight = appRect.height * 0.93;
-    const colWidth = (appRect.width * 0.83 - (appRect.width * 0.011 * 9)) / 10;
+    const tableauHeight = appHeight * 0.94;
+    const colWidth = (appWidth * 0.84 - (appWidth * 0.01 * 9)) / 10;
     const cardHeight = colWidth / 0.7;
+    const rightCardWidth = appWidth * 0.10 * 0.86;
 
     columns.forEach((col, cIdx) => {
       const colEl = document.createElement('div');
@@ -824,8 +779,8 @@
       colEl.appendChild(ph);
 
       if (col.length > 0) {
-        let downStep = Math.min(14, cardHeight * 0.14);
-        let upStep = Math.min(34, cardHeight * 0.34);
+        let downStep = Math.max(8, cardHeight * 0.14);
+        let upStep = Math.max(22, cardHeight * 0.36);
 
         const totalNeeded = () => {
           let h = cardHeight;
@@ -843,14 +798,14 @@
 
         let currentTop = 0;
         col.forEach((card, cardIdx) => {
-          const cardEl = createCardElement(card);
+          const cardEl = createCardElement(card, colWidth);
           cardEl.style.top = `${currentTop}px`;
           cardEl.style.zIndex = cardIdx + 1;
           cardEl.dataset.col = cIdx;
           cardEl.dataset.idx = cardIdx;
 
           if (card.faceUp) {
-            attachPointerHandlers(cardEl, cIdx, cardIdx, upStep);
+            attachPointerHandlers(cardEl, cIdx, cardIdx, upStep, colWidth);
           }
 
           colEl.appendChild(cardEl);
@@ -863,7 +818,7 @@
 
     foundationsEl.innerHTML = '';
     completed.forEach((suit, idx) => {
-      const fCard = createCardElement({ rank: 13, suit, faceUp: true });
+      const fCard = createCardElement({ rank: 13, suit, faceUp: true }, rightCardWidth);
       fCard.className += ' foundation-card';
       fCard.style.top = `${idx * 4}px`;
       fCard.style.zIndex = idx + 1;
@@ -875,13 +830,13 @@
     for (let i = 0; i < dealsLeft; i++) {
       const pile = document.createElement('div');
       pile.className = 'card face-down stock-pile';
-      pile.style.top = `${-i * 7}px`;
+      pile.style.top = `${-i * 6}px`;
       pile.style.zIndex = i + 1;
       stockAreaEl.appendChild(pile);
     }
   }
 
-  function attachPointerHandlers(cardEl, colIdx, cardIdx, upStep) {
+  function attachPointerHandlers(cardEl, colIdx, cardIdx, upStep, cardWidth) {
     cardEl.addEventListener('pointerdown', (e) => {
       if (e.button !== 0 && e.pointerType === 'mouse') return;
       e.stopPropagation();
@@ -901,17 +856,14 @@
       let offsetY = 0;
 
       const firstRect = movingEls[0].getBoundingClientRect();
-      const firstPt = getAppPoint(firstRect.left, firstRect.top);
       if (isRotated) {
         const topRightPt = getAppPoint(firstRect.right, firstRect.top);
         offsetX = startPt.x - topRightPt.x;
         offsetY = startPt.y - topRightPt.y;
       } else {
-        offsetX = startPt.x - firstPt.x;
-        offsetY = startPt.y - firstPt.y;
+        offsetX = startPt.x - firstRect.left;
+        offsetY = startPt.y - firstRect.top;
       }
-
-      const cardWidth = isRotated ? firstRect.height : firstRect.width;
 
       function onPointerMove(ev) {
         const pt = getAppPoint(ev.clientX, ev.clientY);
@@ -927,7 +879,7 @@
           dragStackEl.style.width = `${cardWidth}px`;
 
           movingData.forEach((c, idx) => {
-            const clone = createCardElement(c);
+            const clone = createCardElement(c, cardWidth);
             clone.style.top = `${idx * upStep}px`;
             dragStackEl.appendChild(clone);
           });
@@ -956,9 +908,8 @@
         movingEls.forEach(el => el.style.visibility = 'visible');
 
         const dropPt = getAppPoint(ev.clientX, ev.clientY);
-        const appW = isRotated ? window.innerHeight : window.innerWidth;
-        const tableauLeft = appW * 0.025;
-        const tableauW = appW * 0.83;
+        const tableauLeft = appWidth * 0.02;
+        const tableauW = appWidth * 0.84;
 
         if (dropPt.x >= tableauLeft && dropPt.x <= tableauLeft + tableauW) {
           const relX = dropPt.x - tableauLeft;
@@ -1039,6 +990,9 @@
 
   window.addEventListener('resize', checkOrientation);
   window.addEventListener('orientationchange', checkOrientation);
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', checkOrientation);
+  }
 
   checkOrientation();
   initGame();
