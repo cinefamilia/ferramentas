@@ -16,6 +16,7 @@
     user-select: none;
     -webkit-user-select: none;
     -webkit-touch-callout: none;
+    touch-action: none;
   }
 
   html, body {
@@ -125,7 +126,7 @@
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(0, 0, 0, 0.16);
     overflow: hidden;
     cursor: pointer;
-    transition: box-shadow 0.15s ease;
+    will-change: transform;
   }
 
   .card.face-down {
@@ -204,6 +205,7 @@
   .drag-stack {
     position: absolute;
     pointer-events: none;
+    will-change: transform;
   }
 
   .drag-stack .card {
@@ -354,6 +356,10 @@
       <svg viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5v0A5.5 5.5 0 0 0 9.5 20H13"/></svg>
       <span>Refazer</span>
     </button>
+    <button class="nav-btn" id="btn-fullscreen">
+      <svg viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      <span>Tela Cheia</span>
+    </button>
     <button class="nav-btn" id="btn-exit">
       <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
       <span>Sair</span>
@@ -381,6 +387,7 @@
   const btnHint = document.getElementById('btn-hint');
   const btnUndo = document.getElementById('btn-undo');
   const btnRedo = document.getElementById('btn-redo');
+  const btnFullscreen = document.getElementById('btn-fullscreen');
   const btnExit = document.getElementById('btn-exit');
   const winBtn = document.getElementById('win-btn');
 
@@ -438,12 +445,33 @@
     render();
   }
 
-  function tryLockLandscape() {
-    if (screen.orientation && screen.orientation.lock) {
+  function enterFullscreenAndLandscape() {
+    const docEl = document.documentElement;
+    if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+      const req = docEl.requestFullscreen || docEl.webkitRequestFullscreen;
+      if (req) {
+        req.call(docEl).then(() => {
+          if (screen.orientation && screen.orientation.lock) {
+            screen.orientation.lock('landscape').catch(() => {});
+          }
+        }).catch(() => {});
+      }
+    } else if (screen.orientation && screen.orientation.lock) {
       screen.orientation.lock('landscape').catch(() => {});
     }
   }
 
+  function toggleFullscreen() {
+    const docEl = document.documentElement;
+    if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+      enterFullscreenAndLandscape();
+    } else {
+      const exit = document.exitFullscreen || document.webkitExitFullscreen;
+      if (exit) exit.call(document).catch(() => {});
+    }
+  }
+
+  // Converte ponto da tela física para coordenadas locais dentro do #app
   function getAppPoint(clientX, clientY) {
     if (!isRotated) {
       return { x: clientX, y: clientY };
@@ -836,13 +864,20 @@
     }
   }
 
+  // Arraste fluido corrigido (sem travamento e sem salto de posição ao girar 90°)
   function attachPointerHandlers(cardEl, colIdx, cardIdx, upStep, cardWidth) {
     cardEl.addEventListener('pointerdown', (e) => {
       if (e.button !== 0 && e.pointerType === 'mouse') return;
       e.stopPropagation();
+      e.preventDefault();
       hideBottomBar();
 
       if (!canMoveStack(colIdx, cardIdx)) return;
+
+      const pointerId = e.pointerId;
+      try {
+        cardEl.setPointerCapture(pointerId);
+      } catch (_) {}
 
       const startPt = getAppPoint(e.clientX, e.clientY);
       const colEl = tableauEl.children[colIdx];
@@ -850,33 +885,30 @@
       const movingEls = allCardEls.slice(cardIdx);
       const movingData = columns[colIdx].slice(cardIdx);
 
+      // Calcula posição inicial exata no espaço lógico do #app (evita bug do getBoundingClientRect rotacionado)
+      const colLeft = colEl.offsetLeft + tableauEl.offsetLeft;
+      const cardTop = movingEls[0].offsetTop + tableauEl.offsetTop;
+      const offsetX = startPt.x - colLeft;
+      const offsetY = startPt.y - cardTop;
+
       let isDragging = false;
       let dragStackEl = null;
-      let offsetX = 0;
-      let offsetY = 0;
-
-      const firstRect = movingEls[0].getBoundingClientRect();
-      if (isRotated) {
-        const topRightPt = getAppPoint(firstRect.right, firstRect.top);
-        offsetX = startPt.x - topRightPt.x;
-        offsetY = startPt.y - topRightPt.y;
-      } else {
-        offsetX = startPt.x - firstRect.left;
-        offsetY = startPt.y - firstRect.top;
-      }
 
       function onPointerMove(ev) {
+        if (ev.pointerId !== pointerId) return;
         const pt = getAppPoint(ev.clientX, ev.clientY);
         const dx = pt.x - startPt.x;
         const dy = pt.y - startPt.y;
 
-        if (!isDragging && Math.hypot(dx, dy) > 8) {
+        if (!isDragging && Math.hypot(dx, dy) > 6) {
           isDragging = true;
           movingEls.forEach(el => el.style.visibility = 'hidden');
 
           dragStackEl = document.createElement('div');
           dragStackEl.className = 'drag-stack';
           dragStackEl.style.width = `${cardWidth}px`;
+          dragStackEl.style.left = '0px';
+          dragStackEl.style.top = '0px';
 
           movingData.forEach((c, idx) => {
             const clone = createCardElement(c, cardWidth);
@@ -888,14 +920,31 @@
         }
 
         if (isDragging && dragStackEl) {
-          dragStackEl.style.left = `${pt.x - offsetX}px`;
-          dragStackEl.style.top = `${pt.y - offsetY}px`;
+          const x = pt.x - offsetX;
+          const y = pt.y - offsetY;
+          dragStackEl.style.transform = `translate3d(${x}px, ${y}px, 0)`;
         }
       }
 
+      function cleanup() {
+        cardEl.removeEventListener('pointermove', onPointerMove);
+        cardEl.removeEventListener('pointerup', onPointerUp);
+        cardEl.removeEventListener('pointercancel', onPointerCancel);
+        try {
+          cardEl.releasePointerCapture(pointerId);
+        } catch (_) {}
+      }
+
+      function onPointerCancel(ev) {
+        if (ev.pointerId !== pointerId) return;
+        cleanup();
+        if (dragStackEl) dragStackEl.remove();
+        movingEls.forEach(el => el.style.visibility = 'visible');
+      }
+
       function onPointerUp(ev) {
-        window.removeEventListener('pointermove', onPointerMove);
-        window.removeEventListener('pointerup', onPointerUp);
+        if (ev.pointerId !== pointerId) return;
+        cleanup();
 
         if (!isDragging) {
           autoMove(colIdx, cardIdx);
@@ -908,11 +957,14 @@
         movingEls.forEach(el => el.style.visibility = 'visible');
 
         const dropPt = getAppPoint(ev.clientX, ev.clientY);
-        const tableauLeft = appWidth * 0.02;
-        const tableauW = appWidth * 0.84;
+        const tableauLeft = tableauEl.offsetLeft;
+        const tableauW = tableauEl.offsetWidth;
 
-        if (dropPt.x >= tableauLeft && dropPt.x <= tableauLeft + tableauW) {
-          const relX = dropPt.x - tableauLeft;
+        // Usa o centro horizontal da carta arrastada para acertar a coluna com precisão
+        const cardCenterX = (dropPt.x - offsetX) + (cardWidth * 0.5);
+
+        if (cardCenterX >= tableauLeft - (cardWidth * 0.4) && cardCenterX <= tableauLeft + tableauW + (cardWidth * 0.4)) {
+          const relX = Math.min(tableauW - 1, Math.max(0, cardCenterX - tableauLeft));
           const targetCol = Math.min(9, Math.max(0, Math.floor((relX / tableauW) * 10)));
           if (targetCol !== colIdx && canDropOnColumn(movingData[0], targetCol)) {
             executeMove(colIdx, cardIdx, targetCol);
@@ -920,8 +972,9 @@
         }
       }
 
-      window.addEventListener('pointermove', onPointerMove);
-      window.addEventListener('pointerup', onPointerUp);
+      cardEl.addEventListener('pointermove', onPointerMove);
+      cardEl.addEventListener('pointerup', onPointerUp);
+      cardEl.addEventListener('pointercancel', onPointerCancel);
     });
   }
 
@@ -934,7 +987,7 @@
   }
 
   appEl.addEventListener('pointerdown', (e) => {
-    tryLockLandscape();
+    enterFullscreenAndLandscape();
     if (e.target.closest('#bottom-bar') || e.target.closest('#win-overlay')) return;
     if (e.target.closest('#stock-area')) {
       hideBottomBar();
@@ -968,10 +1021,17 @@
     redo();
   });
 
+  btnFullscreen.addEventListener('click', (e) => {
+    e.stopPropagation();
+    hideBottomBar();
+    toggleFullscreen();
+  });
+
   btnExit.addEventListener('click', (e) => {
     e.stopPropagation();
-    if (document.fullscreenElement) {
-      document.exitFullscreen().catch(() => {});
+    if (document.fullscreenElement || document.webkitFullscreenElement) {
+      const exit = document.exitFullscreen || document.webkitExitFullscreen;
+      if (exit) exit.call(document).catch(() => {});
     }
     window.close();
     setTimeout(() => {
