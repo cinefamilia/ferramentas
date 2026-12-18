@@ -373,6 +373,33 @@
   }
 })();
 </script>
+<script>
+(function setupOfflinePWA() {
+  const iconSvg = `<svg xmlns="http://w3.org" viewBox="0 0 192 192"><rect width="192" height="192" rx="36" fill="#144d1e"/><text x="96" y="132" font-size="115" text-anchor="middle" fill="#ffffff">♠</text></svg>`;
+  const iconUrl = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(iconSvg);
+  const manifest = {
+    name: "Paciência Spider - 2 Naipes",
+    short_name: "Spider",
+    start_url: "./paciencia.html",
+    display: "fullscreen",
+    orientation: "landscape",
+    background_color: "#144d1e",
+    theme_color: "#144d1e",
+    icons: [{ src: iconUrl, sizes: "192x192", type: "image/svg+xml" }]
+  };
+  try {
+    const manifestBlob = new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" });
+    const link = document.createElement("link");
+    link.rel = "manifest";
+    link.href = URL.createObjectURL(manifestBlob);
+    document.head.appendChild(link);
+  } catch (_) {}
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
+})();
+</script>
 </head>
 <body>
 
@@ -422,7 +449,7 @@
 
 <script>
 (() => {
-  const STORAGE_KEY = 'paciencia_spider_autosave_v1';
+  const STORAGE_KEY = 'paciencia_spider_autosave_v2';
 
   const appEl = document.getElementById('app');
   const tableauEl = document.getElementById('tableau');
@@ -709,6 +736,80 @@
     }
 
     for (let safety = 0; safety < 600; safety++) {
+      const surplus = [];
+      const deficit = [];
+      for (let c = 0; c < 10; c++) {
+        if (cols[c].length > targetSizes[c]) surplus.push(c);
+        if (cols[c].length < targetSizes[c]) deficit.push(c);
+      }
+      if (surplus.length === 0 || deficit.length === 0) break;
+      const from = surplus[Math.floor(Math.random() * surplus.length)];
+      const to = deficit[Math.floor(Math.random() * deficit.length)];
+      const maxMove = Math.min(cols[from].length - targetSizes[from], targetSizes[to] - cols[to].length);
+      const count = 1 + Math.floor(Math.random() * maxMove);
+      cols[to].push(...cols[from].splice(cols[from].length - count));
+    }
+
+    for (let c = 0; c < 10; c++) {
+      for (let i = 0; i < cols[c].length; i++) {
+        cols[c][i].faceUp = (i === cols[c].length - 1);
+      }
+    }
+    return { cols, stock: revStock };
+  }
+
+  function generateSolvableDeal() {
+    const suits = ["spade", "heart"];
+    let idCounter = 1;
+    const runs = [];
+    for (let copy = 0; copy < 4; copy++) {
+      for (const suit of suits) {
+        const seq = [];
+        for (let rank = 13; rank >= 1; rank--) {
+          seq.push({ id: idCounter++, suit, rank, faceUp: true });
+        }
+        runs.push(seq);
+      }
+    }
+    const cols = Array.from({ length: 10 }, () => []);
+    const runOrder = shuffleFisherYates(runs);
+    runOrder.forEach((seq, idx) => { cols[idx].push(...seq); });
+
+    const revStock = [];
+
+    for (let deal = 0; deal < 5; deal++) {
+      for (let step = 0; step < 30; step++) {
+        const nonEmpty = [];
+        for (let c = 0; c < 10; c++) if (cols[c].length > 1) nonEmpty.push(c);
+        if (nonEmpty.length === 0) break;
+        const from = nonEmpty[Math.floor(Math.random() * nonEmpty.length)];
+        const col = cols[from];
+        let maxRun = 1;
+        while (maxRun < col.length - 1 &&
+               col[col.length - maxRun - 1].suit === col[col.length - maxRun].suit &&
+               col[col.length - maxRun - 1].rank === col[col.length - maxRun].rank + 1) {
+          maxRun++;
+        }
+        const cut = 1 + Math.floor(Math.random() * Math.min(maxRun, 4));
+        const to = (from + 1 + Math.floor(Math.random() * 9)) % 10;
+        if (cols[to].length <= 15) {
+          cols[to].push(...col.splice(col.length - cut));
+        }
+      }
+
+      for (let c = 9; c >= 0; c--) {
+        if (cols[c].length === 0) {
+          const donor = cols.findIndex(col => col.length > 1);
+          if (donor !== -1) cols[c].push(cols[donor].pop());
+        }
+        const card = cols[c].pop();
+        card.faceUp = false;
+        revStock.push(card);
+      }
+    }
+
+    const targetSizes = new Array(10).fill(5).map((v, i) => i < 4 ? 6 : 5);
+    for (let safety = 0; safety < 1000; safety++) {
       const surplus = [];
       const deficit = [];
       for (let c = 0; c < 10; c++) {
