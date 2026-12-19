@@ -880,8 +880,8 @@ const GENRE_SHEETS = ["Clássicos","Ação","Comédia","Drama","Romance","Musica
 const CINE_ITALIA_TAB = "Cine Itália";
 const RECENTES_ATIVO = true; // liga/desliga manual — chave única de controle da aba/página inicial "Recentes"/"Sugestões"
 // ── RECENTES → SUGESTÕES AUTOMÁTICO ── atualizar DATA_ULTIMA_LEVA (AAAA-MM-DD) a cada leva de filmes.js
-const DATA_ULTIMA_LEVA = "2026-12-12";
-const DIAS_RECENTES = 7;      // passados estes dias da última leva, "Recentes" dá lugar a "Sugestões"
+const DATA_ULTIMA_LEVA = "2026-12-19";
+const DIAS_RECENTES = 3;      // passados estes dias da última leva, "Recentes" dá lugar a "Sugestões"
 const SUGESTOES_QTD = 10;     // filmes sorteados por dia (a lista do dia é a mesma em qualquer aparelho)
 const SUGESTOES_TAB = "Sugestões";
 function diasDesdeUltimaLeva(){ const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(DATA_ULTIMA_LEVA); if(!m) return 0; const leva=new Date(+m[1],+m[2]-1,+m[3]); const h=new Date(); const hoje=new Date(h.getFullYear(),h.getMonth(),h.getDate()); return Math.round((hoje-leva)/86400000); }

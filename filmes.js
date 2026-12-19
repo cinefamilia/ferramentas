@@ -455,9 +455,15 @@ const filmes = [
     "sinopse": "Charles Tatum, um jornalista frustrado e sem escrúpulos, vê a chance de recuperar sua carreira ao cobrir o caso de um homem preso em uma caverna, prolongando o resgate de forma cínica para criar um espetáculo midiático implacável.",
     "genero": "Clássicos",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Consequências",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
+      }
+    ],
     "diretor": "Billy Wilder",
     "ator1": "Kirk Douglas",
     "ator2": "Jan Sterling",
@@ -2962,15 +2968,9 @@ const filmes = [
     "sinopse": "Um policial durão e de métodos nada convencionais é escalado para proteger a única testemunha sobrevivente de uma seita de assassinos psicopatas. Ele transforma uma pequena cidade em um verdadeiro campo de batalha urbano para deter o avanço dos criminosos.",
     "genero": "Ação",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "George P. Cosmatos",
     "ator1": "Sylvester Stallone",
     "ator2": "Brigitte Nielsen",
@@ -3130,13 +3130,18 @@ const filmes = [
     "sinopse": "Um arquiteto estressado e focado no trabalho encontra um controle remoto universal mágico que o permite acelerar e pular os momentos mais chatos de sua vida. Uma comédia emocionante sobre a importância de valorizar o presente e a família.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Adam Sandler",
+    "colecaoTipo": "Franquia - Adam Sandler; Coleção Consequências",
     "ordem": "AS 03",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Adam Sandler",
         "raw": "Franquia - Adam Sandler"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
       }
     ],
     "diretor": "Frank Coraci",
@@ -4489,15 +4494,9 @@ const filmes = [
     "sinopse": "Um pai divorciado leva sua filha adolescente para passar as férias em um resort tropical nas Bahamas para tentar se reaproximar dela. Tudo foge do controle quando a jovem inventa uma mentira absurda para impressionar um rapaz, gerando mal-entendidos hilários.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "Steve Miner",
     "ator1": "Gérard Depardieu",
     "ator2": "Katherine Heigl",
@@ -4547,9 +4546,15 @@ const filmes = [
     "sinopse": "Após ser hipnotizado por um guru de autoajuda, um homem superficial passa a enxergar as mulheres apenas pela sua beleza interior. Ele se apaixona perdidamente por uma jovem generosa que todos ao seu redor veem como obesa.",
     "genero": "Comédia",
     "origem": "genero",
-    "colecaoTipo": null,
+    "colecaoTipo": "Coleção Consequências",
     "ordem": null,
-    "tags": [],
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
+      }
+    ],
     "diretor": "Peter Farrelly",
     "ator1": "Gwyneth Paltrow",
     "ator2": "Jack Black",
@@ -5545,15 +5550,9 @@ const filmes = [
     "sinopse": "Um arquiteto tímido compra um computador moderno para organizar sua vida, mas a máquina ganha consciência própria e se apaixona pela vizinha dele. Começa então um triângulo amoroso bizarro e tecnológico em plena era do sintetizador e do pop dos anos 80.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "Steve Barron",
     "ator1": "Lenny Von Dohlen",
     "ator2": "Virginia Madsen",
@@ -5577,15 +5576,9 @@ const filmes = [
     "sinopse": "Um jovem psiquiatra prestes a se aposentar assume o caso de um homem que afirma ser o lendário amante Don Juan. Durante o tratamento, as histórias românticas do paciente acabam reacendendo a paixão no casamento do próprio médico.",
     "genero": "Romance",
     "origem": "genero",
-    "colecaoTipo": "Coleção Atualização",
+    "colecaoTipo": null,
     "ordem": null,
-    "tags": [
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
-      }
-    ],
+    "tags": [],
     "diretor": "Jeremy Leven",
     "ator1": "Johnny Depp",
     "ator2": "Marlon Brando",
@@ -6173,13 +6166,18 @@ const filmes = [
     "sinopse": "Dois estudantes brilhantes estrangulam um colega apenas para provar sua superioridade intelectual e desafiar a ideia do crime perfeito. Eles escondem o corpo em um baú na sala de estar e oferecem um jantar para os amigos e familiares da vítima.",
     "genero": "Suspense",
     "origem": "genero",
-    "colecaoTipo": "Franquia - Hitchcock",
+    "colecaoTipo": "Franquia - Hitchcock; Coleção Consequências",
     "ordem": "AH 01",
     "tags": [
       {
         "tipo": "Franquia",
         "nome": "Hitchcock",
         "raw": "Franquia - Hitchcock"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
       }
     ],
     "diretor": "Alfred Hitchcock",
@@ -9477,7 +9475,7 @@ const filmes = [
     "ano": 1990,
     "duracao": "02:03:22",
     "gb": 7.7,
-    "local": "HD - King",
+    "local": "HD - TR - King",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B9 | S7 | C7 | G9 | H-1 | Sh1.5",
@@ -12598,18 +12596,13 @@ const filmes = [
     "sinopse": "Um jovem apaixonado suborna um rebelde misterioso da escola para que ele seduza uma garota ranzinza e antissocial. O plano visa permitir que a irmã mais nova dela receba autorização do pai rígido para namorar em uma charmosa releitura adolescente.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
+    "colecaoTipo": "Coleção Clube das Meninas",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Gil Junger",
@@ -12635,18 +12628,13 @@ const filmes = [
     "sinopse": "Uma jovem rica, popular e estilosa de Beverly Hills decide usar sua influência social para transformar uma aluna nova e desajeitada em um sucesso na escola. No processo, ela acaba descobrindo seus próprios sentimentos e a importância de olhar além das aparências.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
+    "colecaoTipo": "Coleção Clube das Meninas",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Amy Heckerling",
@@ -12672,18 +12660,13 @@ const filmes = [
     "sinopse": "Uma jornalista decide escrever uma matéria prática sobre como afastar um homem em pouco tempo, enquanto um publicitário aposta que consegue fazer qualquer mulher se apaixonar por ele no mesmo período. Os dois iniciam um jogo hilário de interesses opostos.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
+    "colecaoTipo": "Coleção Clube das Meninas",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Donald Petrie",
@@ -12709,18 +12692,13 @@ const filmes = [
     "sinopse": "Após ser abandonada pelo namorado que busca uma carreira política séria, uma jovem fashionista decide provar sua inteligência ao entrar na rigorosa faculdade de direito de Harvard. Ela enfrenta os preconceitos locais com muito estilo, carisma e leis.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
+    "colecaoTipo": "Coleção Clube das Meninas",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Robert Luketic",
@@ -12746,18 +12724,13 @@ const filmes = [
     "sinopse": "Uma jovem que cresceu na África e sempre estudou em casa precisa se adaptar à caótica selva social de uma escola pública americana. Ela entra para o grupo das garotas mais populares e cruéis do colégio, dando início a uma divertida guerra de fofocas.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Clube das Meninas; Coleção Atualização",
+    "colecaoTipo": "Coleção Clube das Meninas",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Clube das Meninas",
         "raw": "Coleção Clube das Meninas"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Mark Waters",
@@ -14265,18 +14238,13 @@ const filmes = [
     "sinopse": "A rotina perfeitamente regrada e fria de uma chef de cozinha obsessiva de um badalado restaurante de Nova York vira de cabeça para baixo com a morte de sua irmã. Ela precisa cuidar de sua sobrinha pequena e lidar com a chegada de um subchef extrovertido e alegre.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Gastronômica; Coleção Atualização",
+    "colecaoTipo": "Coleção Gastronômica",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Gastronômica",
         "raw": "Coleção Gastronômica"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "Scott Hicks",
@@ -14877,18 +14845,13 @@ const filmes = [
     "sinopse": "O jovem Daniel LaRusso muda-se para uma nova cidade e torna-se alvo de uma gangue de valentões caratecas de uma academia violenta. Ele encontra apoio no humilde mestre de artes marciais Sr. Miyagi, que o ensina que o caratê é sobre equilíbrio, respeito e defesa.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
+    "colecaoTipo": "Coleção Karatê Kid",
     "ordem": "KK 01",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -14914,18 +14877,13 @@ const filmes = [
     "sinopse": "Daniel viaja com o Sr. Miyagi para Okinawa, no Japão, para visitar o pai moribundo do velho mestre. Lá, Miyagi reencontra um antigo e violento rival, arrastando Daniel para um confronto mortal onde a honra e as tradições locais estão em jogo.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
+    "colecaoTipo": "Coleção Karatê Kid",
     "ordem": "KK 02",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -14951,18 +14909,13 @@ const filmes = [
     "sinopse": "O mestre da violenta academia Cobra Kai busca vingança contra Daniel e o Sr. Miyagi contratando um carateca brutal para derrotar o jovem no torneio. Sob forte pressão psicológica, Daniel entra em conflito com Miyagi antes de descobrir o verdadeiro significado do combate.",
     "genero": null,
     "origem": "colecoes",
-    "colecaoTipo": "Coleção Karatê Kid; Coleção Atualização",
+    "colecaoTipo": "Coleção Karatê Kid",
     "ordem": "KK 03",
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Karatê Kid",
         "raw": "Coleção Karatê Kid"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ],
     "diretor": "John G. Avildsen",
@@ -16338,18 +16291,13 @@ const filmes = [
     "ator6": "Pierre Larquey",
     "origem": "colecoes",
     "genero": null,
-    "colecaoTipo": "Coleção Noir; Coleção Atualização",
+    "colecaoTipo": "Coleção Noir",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção Noir",
         "raw": "Coleção Noir"
-      },
-      {
-        "tipo": "Coleção",
-        "nome": "Coleção Atualização",
-        "raw": "Coleção Atualização"
       }
     ]
   },
@@ -17404,13 +17352,18 @@ const filmes = [
     "sinopse": "Dois homens com personalidades opostas cruzam a Itália em um carro esporte durante um feriado de verão, transformando uma carona casual em uma jornada de excessos e descobertas. O retrato definitivo do milagre econômico italiano, unindo humor vibrante e reflexão profunda.",
     "genero": null,
     "origem": "cine_italia",
-    "colecaoTipo": "Coleção I-CL",
+    "colecaoTipo": "Coleção I-CL; Coleção Consequências",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção I-CL",
         "raw": "Coleção I-CL"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
       }
     ],
     "diretor": "Dino Risi",
@@ -18224,13 +18177,18 @@ const filmes = [
     "sinopse": "Após ser seduzida pelo noivo de sua irmã, uma jovem siciliana engravida e desencadeia uma caótica guerra familiar para salvar a honra da casa. Uma comédia de humor negro afiada que ridiculariza o machismo, a hipocrisia social e as tradições religiosas da época.",
     "genero": null,
     "origem": "cine_italia",
-    "colecaoTipo": "Coleção I-CL",
+    "colecaoTipo": "Coleção I-CL; Coleção Consequências",
     "ordem": null,
     "tags": [
       {
         "tipo": "Coleção",
         "nome": "Coleção I-CL",
         "raw": "Coleção I-CL"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
       }
     ],
     "diretor": "Pietro Germi",
@@ -20186,6 +20144,69 @@ const filmes = [
     "sinopse": "Ao completar 21 anos, Tim descobre que pode viajar no tempo e mudar o passado. Depois de usar o poder para conseguir uma namorada, ele precisa aprender a lidar com consequências disso.",
     "genero": "Romance",
     "origem": "genero",
+    "colecaoTipo": null,
+    "ordem": null,
+    "tags": [],
+    "diretor": "Richard Curtis",
+    "ator1": "Domhnall Gleeson",
+    "ator2": "Rachel McAdams",
+    "ator3": "Bill Nighy",
+    "ator4": "Tom Hollander",
+    "ator5": "Margot Robbie",
+    "ator6": "Lydia Wilson",
+    "nomeOriginal": "About Time"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1WUofTJwWbLr0N791ZjYOJuaGmazWmbLx",
+    "nome": "O Tesouro de Sierra Madre",
+    "ano": 1948,
+    "duracao": "02h 06m",
+    "gb": 5,
+    "local": "TCF.03",
+    "codec": "HEVC",
+    "perfilCor": null,
+    "presetElmedia": "B2 | S0 | C6 | G2 | H0 | Sh1.5",
+    "situacao": "F",
+    "sinopse": "Dois americanos desempregados convencem um garimpeiro a viajar com eles para as montanhas do México em busca de ouro. Mas a natureza hostil, os bandidos locais e a ganância atrapalham a jornada.",
+    "genero": "Clássicos",
+    "origem": "genero",
+    "colecaoTipo": "Coleção Consequências; Coleção Novo",
+    "ordem": null,
+    "tags": [
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Consequências",
+        "raw": "Coleção Consequências"
+      },
+      {
+        "tipo": "Coleção",
+        "nome": "Coleção Novo",
+        "raw": "Coleção Novo"
+      }
+    ],
+    "diretor": "John Huston",
+    "ator1": "Humphrey Bogart",
+    "ator2": "Walter Huston",
+    "ator3": "Tim Holt",
+    "ator4": "Bruce Bennett",
+    "ator5": "Barton MacLane",
+    "ator6": "Alfonso Bedoya",
+    "nomeOriginal": "The Treasure of the Sierra Madre"
+  },
+  {
+    "capa": "https://lh3.googleusercontent.com/d/1dpB2CZdEw0IHdcOtoNj2TISrqr2FZqFh",
+    "nome": "Obsessão",
+    "ano": 2025,
+    "duracao": "01:48:39",
+    "gb": 4.8,
+    "local": "TCF.03",
+    "codec": "AV1",
+    "perfilCor": "HDR",
+    "presetElmedia": "B4 | S3 | C8 | G8 | H-1 | Sh1.5",
+    "situacao": "F",
+    "sinopse": "Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre uma sinistra consequência.",
+    "genero": "Suspense",
+    "origem": "genero",
     "colecaoTipo": "Coleção Novo",
     "ordem": null,
     "tags": [
@@ -20195,14 +20216,14 @@ const filmes = [
         "raw": "Coleção Novo"
       }
     ],
-    "diretor": "Richard Curtis",
-    "ator1": "Domhnall Gleeson",
-    "ator2": "Rachel McAdams",
-    "ator3": "Bill Nighy",
-    "ator4": "Tom Hollander",
-    "ator5": "Margot Robbie",
-    "ator6": "Lydia Wilson",
-    "nomeOriginal": "About Time"
+    "diretor": "Curry Barker",
+    "ator1": "Michael Johnston",
+    "ator2": "Inde Navarrette",
+    "ator3": "Cooper Tomlinson",
+    "ator4": "Megan Lawless",
+    "ator5": "Andy Richter",
+    "ator6": "Haley Fitzgerald",
+    "nomeOriginal": "Obsession"
   }
 ];
 
