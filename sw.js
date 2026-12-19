@@ -1,4 +1,4 @@
-const CACHE = "spider-2naipes-offline-v2";
+const CACHE = "spider-2naipes-offline-v3";
 self.addEventListener("install", e => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(["./paciencia.html"])));
