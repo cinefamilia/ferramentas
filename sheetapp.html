@@ -900,7 +900,7 @@ function buildColecoes(){ const map={}; filmes.forEach(f=>{ (f.tags||[]).forEach
 const COLECOES = buildColecoes(); const COLECAO_KEYS = Object.keys(COLECOES).filter(k=>!/^Coleção I-(CL|CM|ECL|ECM|MD)$/.test(k)&&k!==TAG_NOVO&&k!==TAG_ATUALIZACAO).sort((a,b)=>displayColecaoName(a).localeCompare(displayColecaoName(b),'pt'));
 function displayColecaoName(raw){ return raw.replace(/^Coleção\s+/, ''); }
 // ── LOCAL (pesquisa por dispositivo/nuvem) ───────────────────────────────────
-const LOCAL_DISPOSITIVOS = ['HD','HDPrata','King','TR','TF','TA','Tmac','TCF.01','TCF.02','CF.01','CF.02','Inq','Reserva','adm','cdmaconstr','Rhema','Plenae'];
+const LOCAL_DISPOSITIVOS = ['HD','HDPrata','King','TR','TF','TA','Tmac','TCF.01','TCF.02','TCF.03','CF.01','CF.02','CF.03','Inq','Reserva','adm','cdmaconstr','Rhema','Plenae'];
 const LOCAL_ABA_ORDER = [...GENRE_SHEETS, CINE_ITALIA_TAB, 'Coleções'];
 function localTokens(l){ if(!l) return []; const s=String(l).replace(/HD[\s-]*Prata/ig,'HDPrata'); const out=[]; s.split(/\s*-\s*/).forEach(p=>{ const t=p.trim().toLowerCase(); const d=LOCAL_DISPOSITIVOS.find(x=>x.toLowerCase()===t); if(d && !out.includes(d)) out.push(d); }); return out; }
 const LOCAL_MAP = (()=>{ const m={}; LOCAL_DISPOSITIVOS.forEach(d=>m[d]=[]); filmes.forEach(f=>localTokens(f.local).forEach(d=>m[d].push(f))); return m; })();
