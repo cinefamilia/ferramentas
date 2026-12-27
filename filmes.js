@@ -2063,7 +2063,7 @@ const filmes = [
     "ano": 2011,
     "duracao": "01h 40m",
     "gb": 6.2,
-    "local": "King",
+    "local": "CF.03",
     "codec": "HEVC",
     "perfilCor": "HDR 4K",
     "presetElmedia": "B0 | S-2 | C6 | G9 | H+2 | Sh1",
