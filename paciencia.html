@@ -632,26 +632,105 @@
     btnRedo.disabled = redoStack.length === 0;
   }
 
+  function generateWinnableDeal() {
+    const suits = ['spade', 'heart'];
+    let idCounter = 1;
+    const runs = [];
+    for (let copy = 0; copy < 4; copy++) {
+      for (const suit of suits) {
+        const run = [];
+        for (let rank = 13; rank >= 1; rank--) {
+          run.push({ id: idCounter++, suit, rank, faceUp: true });
+        }
+        runs.push(run);
+      }
+    }
+
+    const shuffledRuns = shuffleFisherYates(runs);
+    const cols = Array.from({ length: 10 }, () => []);
+    for (let i = 0; i < 8; i++) {
+      cols[i] = shuffledRuns[i];
+    }
+
+    const totalDeals = 5;
+    const targetSizes = [6, 6, 6, 6, 5, 5, 5, 5, 5, 5];
+
+    // Quebra sequencias longas em blocos menores distribuindo entre colunas
+    for (let step = 0; step < 65; step++) {
+      const nonEmpty = [];
+      for (let c = 0; c < 10; c++) {
+        if (cols[c].length > 1) nonEmpty.push(c);
+      }
+      if (nonEmpty.length === 0) break;
+      const from = nonEmpty[Math.floor(Math.random() * nonEmpty.length)];
+      const col = cols[from];
+      const maxSplit = Math.min(col.length - 1, 6);
+      const splitOffset = 1 + Math.floor(Math.random() * maxSplit);
+      const splitIdx = col.length - splitOffset;
+
+      const candidates = [];
+      for (let t = 0; t < 10; t++) {
+        if (t !== from && cols[t].length <= 14) candidates.push(t);
+      }
+      if (candidates.length > 0) {
+        const to = candidates[Math.floor(Math.random() * candidates.length)];
+        const moved = col.splice(splitIdx);
+        cols[to].push(...moved);
+      }
+    }
+
+    // Recolhe 50 cartas para o estoque simulando o inverso da distribuicao
+    const generatedStock = [];
+    for (let d = 0; d < totalDeals; d++) {
+      const roundCards = [];
+      for (let c = 9; c >= 0; c--) {
+        if (cols[c].length > 1) {
+          roundCards.push(cols[c].pop());
+        } else {
+          const donor = cols.findIndex(x => x.length > 2);
+          if (donor !== -1) {
+            roundCards.push(cols[donor].pop());
+          } else {
+            const anyCol = cols.findIndex(x => x.length > 0);
+            roundCards.push(cols[anyCol].pop());
+          }
+        }
+      }
+      for (let i = roundCards.length - 1; i >= 0; i--) {
+        roundCards[i].faceUp = false;
+        generatedStock.push(roundCards[i]);
+      }
+    }
+
+    // Ajusta exatamente 6,6,6,6,5,5,5,5,5,5 cartas nas colunas iniciais
+    for (let c = 0; c < 10; c++) {
+      while (cols[c].length > targetSizes[c]) {
+        const receiver = cols.findIndex((col, idx) => col.length < targetSizes[idx]);
+        if (receiver === -1) break;
+        const chunk = cols[c].splice(cols[c].length - 1, 1);
+        cols[receiver].push(...chunk);
+      }
+    }
+
+    // Define faceUp apenas para a carta do topo de cada coluna
+    for (let c = 0; c < 10; c++) {
+      for (let i = 0; i < cols[c].length; i++) {
+        cols[c][i].faceUp = (i === cols[c].length - 1);
+      }
+    }
+
+    return { cols, generatedStock };
+  }
+
   function initGame() {
     clearSavedGame();
-    const deck = createDeck();
-    columns = Array.from({ length: 10 }, () => []);
+    const { cols, generatedStock } = generateWinnableDeal();
+    columns = cols;
+    stock = generatedStock;
     completed = [];
     undoStack = [];
     redoStack = [];
     winOverlayEl.classList.remove('show');
-
-    let idx = 0;
-    for (let c = 0; c < 10; c++) {
-      const count = c < 4 ? 6 : 5;
-      for (let i = 0; i < count; i++) {
-        const card = deck[idx++];
-        card.faceUp = (i === count - 1);
-        columns[c].push(card);
-      }
-    }
-
-    stock = deck.slice(idx);
     updateButtons();
     saveGameToStorage();
     render();
